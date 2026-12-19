@@ -1,0 +1,2001 @@
+order_date,order_id,user_id,category,country,status,sale_price,units
+2026-11-24,10001,58,Footwear,Italy,Complete,98.62,1
+2026-12-13,10002,380,Footwear,Netherlands,Complete,43.49,2
+2026-04-30,10003,259,Footwear,Spain,Cancelled,220.22,4
+2026-04-23,10004,230,Accessories,Switzerland,Complete,233.97,3
+2026-05-23,10005,80,Apparel,United Kingdom,Complete,61.43,1
+2026-07-03,10006,434,Accessories,Italy,Complete,242.97,1
+2026-07-13,10007,41,Accessories,United Kingdom,Returned,89.8,1
+2026-01-24,10008,339,Apparel,Italy,Complete,278.77,1
+2026-07-14,10009,143,Outerwear,United Kingdom,Complete,140.5,2
+2026-12-10,10010,137,Footwear,Germany,Returned,242.8,2
+2026-08-25,10011,195,Accessories,Spain,Cancelled,127.42,1
+2026-04-28,10012,421,Footwear,United Kingdom,Complete,111.31,2
+2026-10-18,10013,449,Accessories,Spain,Cancelled,177.28,4
+2026-03-15,10014,136,Apparel,Spain,Cancelled,194.99,3
+2026-10-27,10015,220,Outerwear,United Kingdom,Complete,319.24,2
+2026-09-18,10016,253,Footwear,Switzerland,Complete,78.56,2
+2026-12-15,10017,217,Footwear,Netherlands,Complete,204.83,4
+2026-09-28,10018,129,Footwear,France,Cancelled,287.16,3
+2026-11-25,10019,175,Footwear,Italy,Complete,80.07,1
+2026-05-15,10020,257,Apparel,France,Cancelled,120.06,2
+2026-03-20,10021,192,Apparel,Switzerland,Returned,127.38,1
+2026-02-27,10022,186,Accessories,Spain,Complete,103.65,1
+2026-02-13,10023,375,Outerwear,France,Returned,253.26,2
+2026-12-04,10024,244,Apparel,Italy,Returned,283.64,4
+2026-04-19,10025,277,Apparel,Italy,Complete,318.62,3
+2026-08-13,10026,265,Outerwear,France,Complete,99.04,3
+2026-01-11,10027,302,Apparel,Spain,Complete,55.23,1
+2026-04-28,10028,35,Footwear,United Kingdom,Complete,181.53,3
+2026-12-09,10029,249,Apparel,Germany,Cancelled,301.62,4
+2026-05-05,10030,402,Outerwear,Netherlands,Complete,61.88,4
+2026-07-01,10031,217,Outerwear,Belgium,Cancelled,50.44,1
+2026-02-01,10032,207,Accessories,France,Complete,89.6,4
+2026-03-13,10033,217,Apparel,Italy,Complete,106.19,1
+2026-08-15,10034,414,Footwear,Switzerland,Cancelled,319.8,1
+2026-02-17,10035,386,Apparel,Germany,Complete,173.41,2
+2026-07-25,10036,31,Apparel,Netherlands,Complete,315.81,3
+2026-08-21,10037,147,Outerwear,Belgium,Complete,89.12,2
+2026-01-30,10038,297,Footwear,United Kingdom,Complete,49.29,4
+2026-09-15,10039,437,Apparel,Switzerland,Returned,57.83,2
+2026-02-05,10040,305,Footwear,Spain,Complete,69.17,2
+2026-10-24,10041,305,Footwear,France,Complete,222.35,3
+2026-05-14,10042,105,Accessories,Spain,Complete,147.8,3
+2026-08-23,10043,162,Footwear,Switzerland,Complete,212.03,1
+2026-02-07,10044,276,Apparel,Italy,Complete,300.98,1
+2026-05-06,10045,190,Accessories,Germany,Complete,272.62,3
+2026-11-10,10046,414,Footwear,Italy,Cancelled,64.52,2
+2026-05-16,10047,60,Footwear,Germany,Complete,115.3,2
+2026-06-25,10048,105,Accessories,Belgium,Complete,293.02,1
+2026-02-17,10049,325,Outerwear,Italy,Complete,36.01,2
+2026-11-23,10050,135,Apparel,Belgium,Returned,236.12,1
+2026-02-27,10051,39,Apparel,Switzerland,Complete,201.02,2
+2026-08-09,10052,66,Footwear,Italy,Complete,291.21,1
+2026-07-03,10053,108,Apparel,France,Complete,257.33,4
+2026-11-14,10054,384,Apparel,Spain,Complete,313.22,2
+2026-07-31,10055,13,Apparel,United Kingdom,Complete,263.64,2
+2026-05-17,10056,82,Footwear,Netherlands,Complete,279.7,2
+2026-04-13,10057,419,Outerwear,United Kingdom,Complete,268.85,2
+2026-04-25,10058,13,Apparel,Netherlands,Complete,114.4,1
+2026-05-23,10059,180,Outerwear,United Kingdom,Complete,67.87,3
+2026-04-02,10060,298,Accessories,Switzerland,Complete,205.02,3
+2026-06-10,10061,224,Footwear,Netherlands,Returned,89.17,1
+2026-08-12,10062,1,Apparel,United Kingdom,Complete,54.94,3
+2026-11-16,10063,161,Footwear,Italy,Returned,123.15,4
+2026-06-17,10064,207,Accessories,Germany,Complete,154.83,4
+2026-12-13,10065,384,Apparel,Italy,Complete,191.16,1
+2026-06-05,10066,147,Apparel,Netherlands,Returned,207.9,3
+2026-08-27,10067,227,Outerwear,Spain,Returned,169.86,2
+2026-12-04,10068,44,Accessories,United Kingdom,Complete,268.25,2
+2026-12-11,10069,159,Apparel,Spain,Complete,41.96,2
+2026-09-01,10070,313,Footwear,Belgium,Complete,287.55,2
+2026-07-16,10071,254,Outerwear,Spain,Complete,221.98,1
+2026-02-24,10072,399,Outerwear,Spain,Complete,264.17,4
+2026-01-26,10073,286,Apparel,France,Complete,73.0,4
+2026-12-08,10074,272,Accessories,Belgium,Returned,267.28,4
+2026-10-08,10075,229,Apparel,Belgium,Complete,108.87,2
+2026-11-23,10076,142,Outerwear,Spain,Complete,160.36,3
+2026-05-01,10077,140,Accessories,United Kingdom,Returned,57.96,2
+2026-04-29,10078,197,Apparel,Spain,Complete,153.24,3
+2026-10-05,10079,239,Outerwear,Switzerland,Complete,272.37,4
+2026-10-27,10080,357,Footwear,Netherlands,Complete,36.68,3
+2026-06-02,10081,386,Outerwear,Netherlands,Returned,248.04,2
+2026-09-07,10082,113,Accessories,Netherlands,Complete,43.27,3
+2026-12-09,10083,348,Outerwear,Germany,Complete,297.07,1
+2026-07-21,10084,304,Footwear,France,Cancelled,157.15,4
+2026-04-04,10085,26,Accessories,Netherlands,Complete,95.32,3
+2026-06-22,10086,390,Outerwear,Italy,Complete,106.9,1
+2026-08-29,10087,10,Footwear,United Kingdom,Complete,220.29,1
+2026-01-16,10088,127,Apparel,Switzerland,Returned,78.43,2
+2026-08-31,10089,343,Footwear,Spain,Complete,234.35,3
+2026-03-27,10090,311,Footwear,Germany,Complete,65.81,1
+2026-06-09,10091,295,Outerwear,Netherlands,Cancelled,91.52,2
+2026-02-22,10092,357,Accessories,France,Returned,258.05,3
+2026-09-30,10093,220,Accessories,France,Returned,219.55,1
+2026-08-04,10094,422,Outerwear,France,Complete,308.82,4
+2026-03-20,10095,223,Apparel,Italy,Returned,265.34,4
+2026-08-27,10096,224,Accessories,United Kingdom,Complete,271.76,1
+2026-05-23,10097,231,Apparel,Belgium,Returned,208.94,4
+2026-06-22,10098,15,Outerwear,United Kingdom,Complete,173.95,3
+2026-05-13,10099,175,Accessories,Italy,Returned,37.89,2
+2026-02-13,10100,124,Outerwear,Belgium,Returned,251.08,4
+2026-11-27,10101,365,Outerwear,Belgium,Complete,61.52,2
+2026-07-27,10102,355,Apparel,Italy,Cancelled,200.74,4
+2026-10-11,10103,272,Accessories,Netherlands,Cancelled,191.86,3
+2026-08-21,10104,139,Accessories,Italy,Complete,69.39,2
+2026-06-11,10105,62,Apparel,Spain,Complete,245.5,3
+2026-10-29,10106,390,Accessories,France,Complete,119.43,3
+2026-04-02,10107,155,Footwear,Germany,Complete,47.97,1
+2026-10-11,10108,150,Apparel,Belgium,Complete,283.73,3
+2026-08-29,10109,246,Outerwear,United Kingdom,Complete,310.17,3
+2026-09-02,10110,59,Footwear,Netherlands,Complete,56.11,1
+2026-03-19,10111,77,Accessories,France,Complete,68.76,4
+2026-11-07,10112,306,Apparel,Netherlands,Complete,293.92,3
+2026-10-29,10113,220,Accessories,Switzerland,Returned,308.63,1
+2026-04-17,10114,321,Apparel,Italy,Cancelled,58.14,2
+2026-03-30,10115,283,Footwear,Germany,Complete,151.43,4
+2026-05-30,10116,17,Apparel,Italy,Cancelled,115.57,4
+2026-02-06,10117,352,Apparel,Italy,Cancelled,203.09,2
+2026-08-06,10118,59,Apparel,Germany,Complete,270.59,1
+2026-01-31,10119,85,Accessories,Italy,Complete,70.44,3
+2026-07-26,10120,140,Outerwear,Belgium,Complete,205.44,4
+2026-06-15,10121,310,Accessories,Switzerland,Complete,100.24,1
+2026-12-11,10122,421,Accessories,Switzerland,Complete,169.09,4
+2026-05-23,10123,93,Outerwear,Belgium,Complete,168.95,4
+2026-06-20,10124,165,Footwear,Germany,Complete,152.32,4
+2026-05-28,10125,340,Outerwear,Switzerland,Complete,60.1,3
+2026-06-15,10126,60,Outerwear,Switzerland,Cancelled,282.77,4
+2026-07-31,10127,28,Apparel,United Kingdom,Returned,250.59,4
+2026-01-27,10128,105,Accessories,Germany,Complete,159.86,4
+2026-03-04,10129,15,Apparel,Germany,Complete,191.99,4
+2026-02-17,10130,116,Footwear,Belgium,Complete,219.6,2
+2026-09-13,10131,367,Accessories,Italy,Complete,272.9,4
+2026-05-05,10132,234,Apparel,Netherlands,Complete,297.73,2
+2026-02-05,10133,142,Outerwear,United Kingdom,Returned,111.14,1
+2026-05-25,10134,372,Accessories,Belgium,Complete,162.27,4
+2026-06-26,10135,171,Outerwear,Belgium,Complete,282.84,2
+2026-10-20,10136,197,Apparel,Netherlands,Complete,125.68,4
+2026-07-15,10137,198,Apparel,Belgium,Complete,70.98,3
+2026-02-21,10138,448,Outerwear,France,Returned,294.48,1
+2026-03-15,10139,210,Apparel,France,Complete,257.73,3
+2026-06-23,10140,320,Outerwear,France,Complete,277.92,4
+2026-06-12,10141,321,Outerwear,Switzerland,Returned,54.5,3
+2026-04-27,10142,383,Footwear,Netherlands,Complete,251.71,1
+2026-08-16,10143,86,Accessories,Switzerland,Complete,127.45,1
+2026-05-31,10144,184,Accessories,Netherlands,Complete,104.6,4
+2026-10-17,10145,350,Apparel,Germany,Complete,57.51,4
+2026-11-14,10146,350,Apparel,Belgium,Returned,75.79,4
+2026-11-23,10147,131,Outerwear,Italy,Cancelled,37.68,4
+2026-05-28,10148,347,Apparel,France,Complete,304.39,3
+2026-11-24,10149,218,Accessories,Belgium,Complete,91.78,4
+2026-09-05,10150,55,Apparel,Netherlands,Returned,137.3,3
+2026-06-01,10151,12,Outerwear,Italy,Complete,196.29,1
+2026-11-07,10152,382,Outerwear,Italy,Complete,208.01,3
+2026-04-23,10153,326,Apparel,Italy,Cancelled,250.34,2
+2026-11-18,10154,50,Footwear,Italy,Complete,44.51,3
+2026-03-09,10155,47,Accessories,United Kingdom,Cancelled,153.42,2
+2026-03-09,10156,403,Accessories,Italy,Complete,108.24,4
+2026-06-01,10157,383,Accessories,France,Complete,309.42,2
+2026-04-26,10158,441,Outerwear,United Kingdom,Complete,260.34,1
+2026-05-16,10159,275,Footwear,Belgium,Complete,226.76,3
+2026-10-27,10160,196,Accessories,France,Cancelled,101.64,1
+2026-11-14,10161,288,Accessories,Spain,Cancelled,53.02,4
+2026-06-04,10162,333,Outerwear,France,Complete,47.92,1
+2026-06-05,10163,253,Footwear,France,Complete,287.87,2
+2026-07-18,10164,233,Accessories,Netherlands,Returned,246.55,2
+2026-08-01,10165,336,Footwear,Belgium,Returned,151.31,3
+2026-01-17,10166,354,Accessories,Spain,Complete,161.74,2
+2026-07-05,10167,51,Accessories,United Kingdom,Complete,148.47,2
+2026-03-04,10168,435,Outerwear,France,Cancelled,95.45,1
+2026-01-26,10169,403,Accessories,Spain,Complete,259.29,2
+2026-02-05,10170,425,Apparel,Spain,Complete,128.64,2
+2026-11-02,10171,2,Accessories,Germany,Complete,188.96,2
+2026-02-26,10172,339,Footwear,Germany,Complete,137.1,2
+2026-10-29,10173,166,Footwear,Germany,Complete,49.93,4
+2026-09-27,10174,59,Footwear,Belgium,Complete,256.73,1
+2026-08-20,10175,258,Apparel,Switzerland,Cancelled,258.22,3
+2026-08-23,10176,330,Footwear,Switzerland,Complete,276.48,4
+2026-02-25,10177,252,Outerwear,France,Complete,126.8,2
+2026-02-03,10178,65,Accessories,United Kingdom,Complete,318.47,3
+2026-08-21,10179,259,Outerwear,France,Cancelled,67.61,2
+2026-08-09,10180,232,Apparel,Netherlands,Complete,270.81,4
+2026-08-01,10181,374,Footwear,United Kingdom,Complete,124.07,3
+2026-07-11,10182,79,Outerwear,France,Complete,272.05,1
+2026-08-10,10183,50,Accessories,Germany,Returned,52.09,3
+2026-12-10,10184,63,Outerwear,United Kingdom,Cancelled,303.22,4
+2026-01-27,10185,148,Accessories,United Kingdom,Complete,199.71,2
+2026-03-21,10186,337,Outerwear,Spain,Complete,134.78,3
+2026-02-28,10187,391,Accessories,Spain,Complete,275.87,1
+2026-11-08,10188,337,Accessories,Switzerland,Complete,112.88,3
+2026-06-23,10189,180,Footwear,Germany,Complete,196.4,4
+2026-02-05,10190,73,Footwear,France,Cancelled,186.19,4
+2026-08-03,10191,233,Accessories,Germany,Complete,123.82,3
+2026-10-18,10192,306,Footwear,Switzerland,Complete,79.86,1
+2026-12-12,10193,42,Accessories,Belgium,Cancelled,155.84,4
+2026-08-01,10194,140,Apparel,France,Complete,157.53,3
+2026-12-14,10195,348,Outerwear,Italy,Complete,97.85,1
+2026-01-04,10196,105,Accessories,Spain,Complete,252.79,3
+2026-06-17,10197,62,Footwear,Belgium,Cancelled,157.74,2
+2026-07-14,10198,273,Apparel,United Kingdom,Complete,148.17,1
+2026-08-12,10199,10,Outerwear,France,Complete,199.09,4
+2026-11-24,10200,214,Accessories,France,Complete,40.94,3
+2026-03-29,10201,411,Outerwear,United Kingdom,Complete,159.46,1
+2026-05-05,10202,224,Outerwear,France,Complete,283.1,3
+2026-04-24,10203,171,Apparel,France,Returned,215.47,2
+2026-06-28,10204,180,Apparel,Spain,Complete,76.74,2
+2026-03-30,10205,309,Apparel,France,Complete,306.12,4
+2026-08-26,10206,387,Outerwear,United Kingdom,Cancelled,125.1,4
+2026-02-04,10207,241,Outerwear,Italy,Complete,203.55,3
+2026-09-17,10208,38,Accessories,Belgium,Complete,45.72,3
+2026-05-27,10209,40,Footwear,Netherlands,Complete,200.39,1
+2026-08-19,10210,415,Apparel,United Kingdom,Returned,170.55,2
+2026-02-01,10211,231,Footwear,United Kingdom,Cancelled,59.03,2
+2026-01-21,10212,127,Outerwear,Belgium,Returned,183.98,2
+2026-07-06,10213,191,Accessories,Netherlands,Complete,255.72,1
+2026-11-20,10214,332,Accessories,France,Complete,61.93,4
+2026-05-26,10215,130,Apparel,United Kingdom,Complete,201.08,2
+2026-06-29,10216,159,Outerwear,Germany,Returned,237.02,1
+2026-06-08,10217,287,Outerwear,United Kingdom,Complete,225.98,1
+2026-11-27,10218,344,Outerwear,United Kingdom,Complete,138.34,2
+2026-04-20,10219,175,Outerwear,Spain,Complete,319.99,2
+2026-02-09,10220,152,Footwear,Switzerland,Cancelled,130.98,2
+2026-11-02,10221,193,Apparel,Germany,Complete,271.93,2
+2026-08-13,10222,23,Outerwear,United Kingdom,Cancelled,240.08,4
+2026-11-09,10223,146,Outerwear,Spain,Returned,103.16,4
+2026-04-10,10224,189,Outerwear,Belgium,Complete,256.77,4
+2026-03-24,10225,419,Apparel,Germany,Complete,49.87,4
+2026-07-10,10226,284,Footwear,France,Complete,58.9,2
+2026-05-20,10227,231,Apparel,Netherlands,Complete,304.73,2
+2026-08-19,10228,179,Footwear,Netherlands,Complete,147.99,3
+2026-05-01,10229,198,Footwear,United Kingdom,Complete,43.03,1
+2026-11-29,10230,172,Apparel,Germany,Complete,116.76,4
+2026-03-13,10231,389,Outerwear,Belgium,Returned,36.5,1
+2026-01-10,10232,132,Apparel,Germany,Returned,302.96,4
+2026-02-26,10233,398,Accessories,Spain,Complete,69.73,2
+2026-08-03,10234,328,Outerwear,France,Complete,273.46,4
+2026-11-02,10235,275,Footwear,Spain,Cancelled,75.92,4
+2026-01-01,10236,315,Accessories,Spain,Returned,153.72,1
+2026-09-26,10237,185,Footwear,Switzerland,Complete,283.9,1
+2026-11-22,10238,199,Accessories,Italy,Cancelled,39.63,1
+2026-06-26,10239,124,Footwear,United Kingdom,Complete,47.64,3
+2026-11-26,10240,90,Outerwear,Belgium,Cancelled,86.95,2
+2026-02-02,10241,367,Outerwear,Switzerland,Complete,92.45,2
+2026-01-22,10242,162,Accessories,Netherlands,Returned,169.92,1
+2026-11-28,10243,98,Accessories,United Kingdom,Complete,281.75,3
+2026-05-20,10244,64,Accessories,Netherlands,Complete,246.84,4
+2026-06-23,10245,96,Outerwear,Belgium,Complete,298.43,3
+2026-02-12,10246,373,Outerwear,France,Complete,206.7,2
+2026-10-07,10247,151,Accessories,France,Complete,128.46,3
+2026-06-06,10248,229,Outerwear,Germany,Cancelled,161.51,4
+2026-01-22,10249,373,Accessories,Netherlands,Complete,217.25,1
+2026-02-08,10250,344,Outerwear,United Kingdom,Returned,263.31,2
+2026-01-16,10251,74,Outerwear,Switzerland,Complete,54.16,3
+2026-07-05,10252,197,Footwear,Germany,Cancelled,163.23,3
+2026-07-10,10253,228,Footwear,Germany,Returned,139.58,3
+2026-11-29,10254,143,Apparel,France,Complete,244.67,4
+2026-09-23,10255,199,Footwear,Italy,Complete,235.65,2
+2026-11-10,10256,147,Outerwear,Spain,Complete,73.68,1
+2026-08-20,10257,89,Outerwear,France,Cancelled,310.75,3
+2026-12-08,10258,178,Footwear,Italy,Complete,277.64,2
+2026-07-05,10259,261,Apparel,France,Complete,260.74,2
+2026-09-10,10260,14,Accessories,United Kingdom,Complete,264.04,2
+2026-11-10,10261,45,Footwear,Italy,Complete,319.88,4
+2026-09-27,10262,211,Outerwear,France,Complete,312.13,1
+2026-08-19,10263,239,Accessories,Germany,Returned,217.34,2
+2026-03-08,10264,222,Footwear,France,Returned,78.61,2
+2026-03-24,10265,166,Apparel,United Kingdom,Returned,290.05,1
+2026-05-09,10266,101,Accessories,Germany,Cancelled,121.31,1
+2026-09-15,10267,329,Apparel,Germany,Complete,222.74,3
+2026-10-16,10268,22,Footwear,France,Complete,305.34,3
+2026-11-30,10269,108,Outerwear,Switzerland,Complete,288.36,3
+2026-11-25,10270,155,Outerwear,Spain,Cancelled,150.74,4
+2026-02-07,10271,353,Footwear,Germany,Complete,153.45,4
+2026-04-15,10272,175,Apparel,United Kingdom,Cancelled,126.01,3
+2026-07-24,10273,67,Accessories,France,Complete,103.9,1
+2026-05-17,10274,231,Apparel,Germany,Complete,49.42,4
+2026-11-12,10275,215,Apparel,Germany,Complete,301.12,3
+2026-04-08,10276,391,Apparel,Belgium,Returned,168.04,3
+2026-09-12,10277,12,Footwear,Netherlands,Returned,165.31,2
+2026-04-21,10278,299,Accessories,Switzerland,Complete,115.19,4
+2026-05-27,10279,275,Footwear,France,Complete,73.17,3
+2026-07-07,10280,392,Outerwear,United Kingdom,Complete,149.17,2
+2026-07-05,10281,284,Accessories,France,Complete,178.71,3
+2026-11-16,10282,349,Footwear,Germany,Complete,147.26,3
+2026-10-13,10283,188,Apparel,Spain,Returned,180.1,1
+2026-01-24,10284,20,Apparel,United Kingdom,Complete,183.01,2
+2026-11-07,10285,264,Apparel,United Kingdom,Returned,125.78,4
+2026-11-12,10286,379,Accessories,United Kingdom,Returned,271.06,4
+2026-10-16,10287,154,Outerwear,Switzerland,Complete,129.4,1
+2026-08-02,10288,299,Accessories,Switzerland,Returned,170.26,2
+2026-01-27,10289,299,Outerwear,Germany,Returned,214.27,4
+2026-03-17,10290,421,Apparel,Switzerland,Returned,305.24,1
+2026-04-08,10291,10,Outerwear,United Kingdom,Complete,78.16,2
+2026-07-30,10292,257,Outerwear,Switzerland,Cancelled,74.35,2
+2026-10-15,10293,167,Outerwear,Netherlands,Complete,307.66,4
+2026-09-30,10294,176,Accessories,Italy,Returned,172.99,2
+2026-05-23,10295,286,Accessories,Spain,Complete,254.78,2
+2026-09-08,10296,163,Outerwear,United Kingdom,Returned,301.1,3
+2026-05-28,10297,63,Outerwear,Netherlands,Complete,307.06,2
+2026-05-29,10298,22,Accessories,France,Complete,298.34,3
+2026-09-03,10299,110,Apparel,Italy,Returned,233.41,2
+2026-02-25,10300,316,Apparel,Spain,Complete,225.9,2
+2026-11-23,10301,120,Footwear,France,Complete,129.13,4
+2026-02-21,10302,349,Apparel,Switzerland,Returned,313.7,2
+2026-07-28,10303,335,Outerwear,Belgium,Cancelled,91.84,3
+2026-06-14,10304,147,Footwear,France,Cancelled,198.63,1
+2026-03-31,10305,214,Apparel,Switzerland,Complete,259.57,2
+2026-05-29,10306,449,Footwear,Switzerland,Complete,196.87,1
+2026-06-21,10307,146,Outerwear,Belgium,Complete,277.55,4
+2026-05-20,10308,99,Footwear,United Kingdom,Complete,243.37,3
+2026-04-06,10309,8,Accessories,Italy,Returned,227.2,2
+2026-03-31,10310,313,Outerwear,Netherlands,Returned,128.46,4
+2026-12-09,10311,49,Apparel,Germany,Complete,127.23,2
+2026-01-04,10312,134,Outerwear,Spain,Complete,249.82,3
+2026-06-04,10313,299,Footwear,Italy,Cancelled,137.47,2
+2026-02-01,10314,342,Footwear,Belgium,Complete,80.52,3
+2026-03-02,10315,328,Accessories,United Kingdom,Returned,97.94,2
+2026-09-02,10316,79,Outerwear,United Kingdom,Complete,235.05,4
+2026-10-03,10317,411,Apparel,Spain,Cancelled,250.1,1
+2026-09-27,10318,229,Accessories,France,Returned,66.98,2
+2026-10-21,10319,275,Apparel,Germany,Complete,278.53,4
+2026-03-01,10320,349,Apparel,Belgium,Complete,291.18,4
+2026-01-29,10321,233,Apparel,Netherlands,Complete,195.71,4
+2026-12-11,10322,414,Accessories,Switzerland,Complete,107.52,1
+2026-04-22,10323,297,Footwear,Switzerland,Complete,133.19,1
+2026-10-05,10324,31,Footwear,Belgium,Complete,116.82,2
+2026-03-11,10325,393,Outerwear,United Kingdom,Complete,162.83,4
+2026-07-12,10326,42,Apparel,United Kingdom,Complete,85.86,4
+2026-09-28,10327,66,Apparel,Switzerland,Complete,313.87,4
+2026-12-11,10328,369,Outerwear,Netherlands,Complete,105.54,3
+2026-03-21,10329,142,Apparel,France,Complete,265.7,4
+2026-11-11,10330,393,Footwear,Spain,Complete,54.18,1
+2026-08-17,10331,307,Footwear,Spain,Cancelled,47.61,4
+2026-04-30,10332,277,Apparel,Switzerland,Complete,178.61,3
+2026-04-30,10333,418,Accessories,United Kingdom,Complete,121.0,2
+2026-12-05,10334,267,Apparel,Netherlands,Complete,113.42,2
+2026-11-17,10335,348,Outerwear,Belgium,Complete,312.1,4
+2026-09-26,10336,164,Outerwear,Netherlands,Complete,120.47,2
+2026-10-03,10337,243,Apparel,Spain,Complete,279.4,2
+2026-08-26,10338,30,Outerwear,Netherlands,Returned,186.05,4
+2026-05-05,10339,131,Apparel,United Kingdom,Cancelled,57.54,4
+2026-07-09,10340,48,Apparel,Switzerland,Complete,142.49,1
+2026-02-07,10341,97,Apparel,Belgium,Complete,282.8,3
+2026-06-05,10342,8,Apparel,Spain,Cancelled,68.44,4
+2026-05-05,10343,357,Apparel,Netherlands,Complete,192.34,3
+2026-07-14,10344,239,Accessories,Italy,Complete,137.5,4
+2026-08-27,10345,51,Outerwear,United Kingdom,Complete,140.65,4
+2026-01-24,10346,289,Apparel,Germany,Complete,109.32,4
+2026-06-01,10347,79,Apparel,United Kingdom,Complete,143.25,2
+2026-09-13,10348,282,Accessories,Italy,Complete,310.45,4
+2026-08-24,10349,87,Accessories,Germany,Complete,240.29,4
+2026-04-05,10350,278,Footwear,Switzerland,Complete,304.38,1
+2026-01-04,10351,212,Apparel,Spain,Complete,236.54,1
+2026-04-22,10352,259,Outerwear,United Kingdom,Complete,211.08,4
+2026-12-04,10353,250,Footwear,Switzerland,Returned,192.22,1
+2026-01-09,10354,272,Accessories,Italy,Complete,178.13,4
+2026-04-02,10355,55,Footwear,Germany,Complete,89.7,3
+2026-07-01,10356,137,Outerwear,France,Complete,308.4,4
+2026-10-17,10357,125,Apparel,Italy,Cancelled,271.0,1
+2026-12-01,10358,440,Footwear,France,Complete,143.09,4
+2026-01-29,10359,327,Footwear,Germany,Complete,177.46,4
+2026-11-27,10360,402,Accessories,France,Returned,296.96,2
+2026-04-19,10361,445,Outerwear,Italy,Complete,298.39,3
+2026-10-06,10362,289,Footwear,Germany,Complete,39.46,2
+2026-10-28,10363,74,Outerwear,France,Complete,81.3,2
+2026-10-18,10364,428,Outerwear,United Kingdom,Complete,250.35,2
+2026-02-10,10365,257,Accessories,Switzerland,Complete,159.57,1
+2026-06-24,10366,310,Outerwear,United Kingdom,Complete,215.73,4
+2026-09-09,10367,117,Accessories,Netherlands,Complete,87.94,4
+2026-02-13,10368,396,Accessories,Spain,Cancelled,55.95,3
+2026-03-20,10369,195,Apparel,Netherlands,Complete,137.8,1
+2026-01-03,10370,158,Outerwear,United Kingdom,Complete,64.14,1
+2026-04-06,10371,221,Outerwear,Netherlands,Complete,42.48,3
+2026-10-11,10372,48,Accessories,Netherlands,Complete,118.18,4
+2026-02-13,10373,372,Apparel,Germany,Cancelled,143.51,2
+2026-05-18,10374,155,Accessories,Belgium,Complete,53.03,4
+2026-05-22,10375,216,Accessories,Belgium,Complete,137.92,2
+2026-11-17,10376,254,Apparel,Belgium,Complete,73.61,1
+2026-07-22,10377,171,Outerwear,United Kingdom,Complete,130.4,2
+2026-06-03,10378,165,Apparel,Belgium,Complete,85.63,4
+2026-06-13,10379,150,Outerwear,Spain,Complete,142.18,4
+2026-07-06,10380,59,Apparel,Germany,Cancelled,253.77,1
+2026-08-25,10381,363,Apparel,Belgium,Complete,271.92,1
+2026-07-29,10382,345,Outerwear,Germany,Cancelled,121.31,3
+2026-12-04,10383,79,Outerwear,Netherlands,Complete,162.98,4
+2026-10-26,10384,206,Outerwear,Switzerland,Complete,234.97,1
+2026-02-25,10385,394,Apparel,United Kingdom,Complete,219.39,1
+2026-10-16,10386,331,Outerwear,United Kingdom,Complete,65.19,1
+2026-05-13,10387,114,Apparel,Belgium,Complete,146.47,2
+2026-06-26,10388,13,Outerwear,France,Complete,153.55,1
+2026-03-01,10389,426,Apparel,United Kingdom,Complete,132.77,2
+2026-09-24,10390,248,Accessories,Belgium,Complete,159.88,4
+2026-06-13,10391,35,Accessories,Switzerland,Cancelled,67.8,3
+2026-11-28,10392,56,Apparel,Spain,Returned,84.72,2
+2026-06-19,10393,287,Outerwear,Belgium,Complete,262.36,2
+2026-04-06,10394,328,Outerwear,Netherlands,Complete,245.16,2
+2026-08-19,10395,304,Outerwear,Netherlands,Complete,235.85,2
+2026-05-23,10396,386,Footwear,France,Returned,88.28,3
+2026-04-11,10397,235,Footwear,Italy,Cancelled,280.85,3
+2026-11-02,10398,199,Outerwear,France,Complete,135.32,4
+2026-11-13,10399,89,Accessories,France,Cancelled,73.18,1
+2026-05-03,10400,157,Footwear,Germany,Complete,232.63,4
+2026-08-03,10401,306,Apparel,Netherlands,Complete,87.94,2
+2026-10-12,10402,86,Outerwear,Italy,Complete,88.32,4
+2026-11-14,10403,28,Accessories,Switzerland,Complete,73.91,4
+2026-10-15,10404,259,Outerwear,Netherlands,Cancelled,175.14,4
+2026-09-08,10405,86,Footwear,Switzerland,Complete,118.25,3
+2026-04-26,10406,276,Accessories,Germany,Complete,196.21,4
+2026-10-09,10407,262,Footwear,France,Complete,255.91,3
+2026-10-05,10408,422,Footwear,Belgium,Returned,97.28,4
+2026-02-22,10409,377,Apparel,Italy,Complete,163.17,3
+2026-02-14,10410,225,Footwear,Spain,Complete,266.05,3
+2026-11-09,10411,324,Outerwear,Germany,Returned,74.68,2
+2026-04-16,10412,413,Footwear,United Kingdom,Returned,115.11,2
+2026-06-15,10413,361,Accessories,Italy,Returned,111.19,1
+2026-03-11,10414,385,Outerwear,Switzerland,Complete,282.11,2
+2026-03-09,10415,128,Apparel,United Kingdom,Complete,252.02,4
+2026-09-08,10416,73,Accessories,Netherlands,Complete,163.82,1
+2026-07-26,10417,264,Accessories,United Kingdom,Complete,305.82,3
+2026-10-25,10418,2,Footwear,Belgium,Cancelled,224.28,3
+2026-02-02,10419,408,Outerwear,Spain,Complete,270.08,4
+2026-05-18,10420,166,Accessories,United Kingdom,Returned,199.71,4
+2026-06-25,10421,350,Footwear,Switzerland,Complete,213.46,4
+2026-01-09,10422,64,Apparel,Belgium,Complete,35.19,4
+2026-04-14,10423,353,Apparel,Italy,Complete,284.21,3
+2026-02-17,10424,336,Accessories,Italy,Complete,140.98,2
+2026-01-27,10425,203,Accessories,Spain,Complete,221.81,1
+2026-01-01,10426,110,Outerwear,France,Complete,204.2,4
+2026-01-05,10427,5,Accessories,France,Complete,232.8,4
+2026-02-06,10428,118,Outerwear,France,Cancelled,264.7,1
+2026-06-10,10429,189,Accessories,Germany,Complete,255.44,2
+2026-11-25,10430,347,Apparel,France,Returned,195.54,2
+2026-08-14,10431,180,Apparel,Germany,Complete,210.58,4
+2026-04-22,10432,45,Footwear,Germany,Complete,203.03,4
+2026-06-29,10433,220,Accessories,Germany,Complete,113.94,1
+2026-05-08,10434,284,Accessories,Switzerland,Cancelled,284.61,2
+2026-09-23,10435,311,Apparel,Netherlands,Complete,219.16,2
+2026-09-11,10436,198,Footwear,Spain,Complete,216.85,1
+2026-09-28,10437,7,Accessories,United Kingdom,Complete,145.25,4
+2026-07-07,10438,280,Apparel,Belgium,Complete,39.76,1
+2026-01-08,10439,135,Apparel,Switzerland,Complete,305.37,4
+2026-09-17,10440,147,Outerwear,Netherlands,Cancelled,149.65,2
+2026-05-23,10441,43,Accessories,France,Returned,297.46,2
+2026-10-02,10442,168,Outerwear,France,Complete,234.12,2
+2026-01-30,10443,126,Footwear,Netherlands,Complete,164.21,1
+2026-06-08,10444,342,Apparel,France,Complete,236.75,1
+2026-03-25,10445,255,Accessories,Italy,Complete,140.98,3
+2026-03-02,10446,395,Footwear,United Kingdom,Complete,112.51,1
+2026-05-15,10447,365,Footwear,Belgium,Complete,180.57,1
+2026-09-13,10448,440,Apparel,United Kingdom,Complete,107.71,1
+2026-10-21,10449,346,Footwear,Spain,Cancelled,180.02,1
+2026-01-07,10450,126,Footwear,Belgium,Complete,144.15,2
+2026-04-02,10451,440,Footwear,Netherlands,Complete,126.71,4
+2026-06-13,10452,139,Footwear,United Kingdom,Complete,178.08,1
+2026-04-02,10453,115,Footwear,Netherlands,Complete,284.94,3
+2026-06-09,10454,168,Footwear,Belgium,Complete,140.14,3
+2026-10-16,10455,402,Accessories,Spain,Complete,139.96,4
+2026-04-11,10456,376,Apparel,Germany,Complete,300.73,1
+2026-04-30,10457,278,Accessories,Switzerland,Complete,35.42,4
+2026-06-07,10458,54,Apparel,Spain,Complete,175.23,1
+2026-03-14,10459,365,Accessories,France,Complete,297.56,4
+2026-07-10,10460,235,Footwear,France,Returned,73.05,4
+2026-02-08,10461,304,Footwear,Netherlands,Cancelled,309.8,2
+2026-05-30,10462,134,Accessories,Netherlands,Cancelled,272.09,3
+2026-06-12,10463,232,Accessories,Spain,Complete,303.91,2
+2026-10-27,10464,56,Apparel,France,Complete,163.13,3
+2026-07-28,10465,62,Accessories,Spain,Complete,122.87,3
+2026-03-03,10466,47,Apparel,Italy,Cancelled,233.61,1
+2026-04-21,10467,428,Accessories,Germany,Complete,237.68,3
+2026-07-22,10468,263,Footwear,Italy,Complete,268.73,2
+2026-01-16,10469,208,Outerwear,Spain,Complete,166.68,2
+2026-03-04,10470,7,Footwear,Spain,Complete,91.47,4
+2026-07-10,10471,352,Footwear,Italy,Complete,41.21,1
+2026-04-12,10472,331,Outerwear,Germany,Complete,292.95,3
+2026-03-04,10473,22,Outerwear,Switzerland,Complete,298.38,4
+2026-07-22,10474,255,Footwear,Netherlands,Cancelled,156.6,3
+2026-04-20,10475,96,Accessories,Italy,Complete,286.78,1
+2026-11-11,10476,318,Apparel,Italy,Complete,152.42,4
+2026-02-01,10477,45,Accessories,Netherlands,Complete,154.48,2
+2026-11-19,10478,411,Footwear,Netherlands,Cancelled,137.35,4
+2026-06-26,10479,290,Accessories,Netherlands,Complete,86.25,3
+2026-11-02,10480,113,Footwear,Italy,Complete,265.47,4
+2026-09-29,10481,184,Apparel,Germany,Complete,105.64,2
+2026-05-17,10482,274,Footwear,Spain,Returned,276.25,4
+2026-07-01,10483,430,Apparel,Germany,Complete,203.87,3
+2026-10-30,10484,15,Accessories,Germany,Returned,305.29,4
+2026-10-05,10485,159,Apparel,Belgium,Complete,60.72,2
+2026-11-05,10486,113,Footwear,Belgium,Complete,129.54,2
+2026-03-08,10487,175,Apparel,United Kingdom,Complete,41.25,2
+2026-02-26,10488,434,Accessories,France,Complete,235.79,4
+2026-10-28,10489,52,Accessories,Italy,Complete,73.89,2
+2026-08-12,10490,406,Outerwear,United Kingdom,Complete,236.55,3
+2026-04-25,10491,341,Apparel,Netherlands,Complete,244.19,3
+2026-03-07,10492,91,Footwear,Netherlands,Returned,44.23,3
+2026-11-10,10493,114,Footwear,Belgium,Complete,129.38,1
+2026-05-02,10494,178,Accessories,Germany,Cancelled,287.32,1
+2026-12-10,10495,328,Accessories,Belgium,Complete,110.59,2
+2026-02-04,10496,180,Accessories,France,Cancelled,35.37,4
+2026-08-13,10497,376,Outerwear,Germany,Complete,175.53,4
+2026-06-29,10498,280,Outerwear,France,Complete,259.79,2
+2026-03-25,10499,232,Footwear,Switzerland,Complete,40.72,3
+2026-02-23,10500,38,Accessories,Germany,Complete,80.86,1
+2026-10-08,10501,48,Accessories,Belgium,Cancelled,43.83,2
+2026-11-07,10502,223,Apparel,Switzerland,Complete,129.36,2
+2026-07-29,10503,357,Accessories,Italy,Complete,102.7,1
+2026-07-21,10504,293,Outerwear,Germany,Complete,137.84,4
+2026-02-14,10505,151,Outerwear,Spain,Complete,42.33,2
+2026-11-23,10506,150,Footwear,Belgium,Complete,122.88,4
+2026-08-30,10507,251,Accessories,France,Cancelled,190.08,2
+2026-07-09,10508,196,Accessories,Germany,Complete,47.72,4
+2026-08-27,10509,135,Apparel,Italy,Returned,52.57,1
+2026-02-13,10510,343,Accessories,Netherlands,Returned,99.84,1
+2026-07-18,10511,420,Outerwear,Belgium,Returned,286.27,4
+2026-06-03,10512,41,Outerwear,Switzerland,Returned,197.8,2
+2026-03-03,10513,388,Outerwear,Germany,Complete,312.07,2
+2026-03-06,10514,22,Outerwear,France,Cancelled,159.09,2
+2026-11-01,10515,133,Accessories,France,Complete,145.61,4
+2026-10-10,10516,167,Accessories,Belgium,Complete,259.17,4
+2026-02-27,10517,213,Apparel,Germany,Returned,202.56,1
+2026-02-24,10518,289,Footwear,Italy,Returned,285.84,4
+2026-05-16,10519,197,Outerwear,Belgium,Complete,84.08,4
+2026-03-15,10520,317,Outerwear,Switzerland,Complete,288.53,3
+2026-05-02,10521,26,Outerwear,Italy,Complete,40.77,3
+2026-06-09,10522,144,Outerwear,France,Complete,73.3,4
+2026-06-14,10523,138,Outerwear,France,Complete,160.89,4
+2026-09-06,10524,389,Accessories,Switzerland,Returned,260.57,1
+2026-06-09,10525,364,Outerwear,Germany,Returned,285.61,1
+2026-03-30,10526,99,Apparel,Switzerland,Complete,44.43,1
+2026-07-04,10527,361,Apparel,Italy,Complete,269.7,4
+2026-11-22,10528,64,Footwear,Spain,Complete,174.3,4
+2026-04-01,10529,446,Outerwear,United Kingdom,Complete,81.6,3
+2026-02-16,10530,146,Footwear,Netherlands,Complete,81.43,2
+2026-04-24,10531,332,Apparel,Spain,Complete,220.7,1
+2026-12-16,10532,5,Outerwear,Germany,Cancelled,84.36,1
+2026-04-25,10533,130,Accessories,Italy,Complete,290.21,3
+2026-08-24,10534,130,Apparel,Belgium,Complete,228.0,4
+2026-10-27,10535,53,Footwear,United Kingdom,Returned,219.49,3
+2026-06-02,10536,351,Footwear,Belgium,Complete,130.84,3
+2026-11-24,10537,167,Accessories,Italy,Cancelled,237.66,3
+2026-04-07,10538,77,Apparel,Switzerland,Returned,150.17,3
+2026-12-15,10539,72,Footwear,Belgium,Complete,108.94,4
+2026-07-27,10540,199,Footwear,Spain,Complete,242.07,2
+2026-10-01,10541,327,Outerwear,United Kingdom,Returned,120.56,2
+2026-12-03,10542,449,Apparel,Italy,Complete,169.17,3
+2026-10-14,10543,391,Apparel,United Kingdom,Cancelled,60.45,3
+2026-04-25,10544,382,Accessories,Netherlands,Complete,140.93,3
+2026-08-26,10545,436,Footwear,Belgium,Complete,281.92,1
+2026-08-30,10546,100,Footwear,Netherlands,Returned,120.03,1
+2026-03-19,10547,71,Apparel,United Kingdom,Complete,316.35,4
+2026-03-15,10548,162,Apparel,France,Complete,129.8,2
+2026-06-10,10549,325,Footwear,Switzerland,Complete,112.96,2
+2026-10-23,10550,392,Apparel,Belgium,Complete,71.88,4
+2026-11-21,10551,220,Outerwear,Netherlands,Complete,144.25,1
+2026-10-01,10552,103,Accessories,Switzerland,Complete,250.7,2
+2026-01-10,10553,347,Footwear,Spain,Complete,232.65,3
+2026-06-09,10554,67,Footwear,Netherlands,Returned,202.77,2
+2026-02-03,10555,422,Footwear,Italy,Complete,164.94,3
+2026-08-11,10556,352,Apparel,United Kingdom,Complete,137.39,2
+2026-03-26,10557,416,Outerwear,Switzerland,Complete,98.93,2
+2026-04-19,10558,376,Footwear,Germany,Complete,139.48,1
+2026-07-12,10559,449,Accessories,Switzerland,Returned,318.48,1
+2026-12-01,10560,429,Footwear,Switzerland,Cancelled,68.0,4
+2026-07-14,10561,64,Accessories,Belgium,Cancelled,78.64,1
+2026-06-04,10562,216,Footwear,Italy,Returned,207.61,2
+2026-08-03,10563,426,Footwear,France,Complete,67.49,1
+2026-09-12,10564,102,Apparel,Italy,Returned,312.34,3
+2026-07-29,10565,152,Apparel,Switzerland,Returned,176.46,2
+2026-09-04,10566,170,Apparel,Switzerland,Complete,226.42,1
+2026-10-21,10567,343,Outerwear,Germany,Complete,257.16,1
+2026-02-21,10568,132,Apparel,Belgium,Complete,110.28,1
+2026-02-21,10569,417,Apparel,Switzerland,Complete,137.66,3
+2026-08-07,10570,379,Footwear,France,Complete,37.76,2
+2026-12-06,10571,332,Apparel,United Kingdom,Complete,289.94,3
+2026-02-17,10572,191,Accessories,Germany,Complete,149.22,4
+2026-05-20,10573,428,Outerwear,Belgium,Complete,219.92,2
+2026-02-27,10574,68,Footwear,Germany,Complete,153.57,4
+2026-10-19,10575,348,Outerwear,Germany,Returned,143.23,3
+2026-11-10,10576,15,Apparel,Belgium,Complete,67.19,4
+2026-08-14,10577,24,Footwear,Italy,Cancelled,124.56,2
+2026-12-09,10578,448,Accessories,France,Complete,223.59,2
+2026-09-04,10579,178,Outerwear,Germany,Returned,289.24,1
+2026-01-06,10580,330,Apparel,Belgium,Complete,282.78,1
+2026-09-09,10581,165,Apparel,United Kingdom,Complete,49.35,2
+2026-10-09,10582,330,Outerwear,Netherlands,Complete,57.47,4
+2026-10-21,10583,230,Footwear,Belgium,Complete,125.08,4
+2026-12-01,10584,10,Footwear,Netherlands,Complete,45.21,1
+2026-02-16,10585,406,Accessories,Spain,Cancelled,226.37,3
+2026-07-06,10586,423,Footwear,Spain,Complete,129.61,4
+2026-12-03,10587,187,Outerwear,France,Complete,251.41,2
+2026-01-02,10588,175,Accessories,Italy,Returned,183.77,1
+2026-01-24,10589,85,Outerwear,Germany,Cancelled,246.62,4
+2026-02-24,10590,131,Apparel,Spain,Complete,300.11,4
+2026-04-21,10591,235,Apparel,United Kingdom,Complete,250.79,1
+2026-11-21,10592,429,Footwear,Belgium,Complete,222.66,2
+2026-09-13,10593,3,Footwear,Netherlands,Returned,172.64,2
+2026-10-24,10594,89,Apparel,France,Complete,222.39,3
+2026-09-16,10595,197,Outerwear,Spain,Complete,148.39,3
+2026-05-31,10596,232,Apparel,Germany,Complete,206.72,3
+2026-10-08,10597,441,Accessories,Spain,Complete,94.77,3
+2026-06-26,10598,345,Apparel,Germany,Returned,189.61,3
+2026-03-01,10599,390,Accessories,Belgium,Returned,197.63,4
+2026-12-12,10600,383,Accessories,Netherlands,Complete,183.98,1
+2026-07-15,10601,75,Footwear,Switzerland,Complete,111.09,2
+2026-05-27,10602,350,Accessories,Germany,Complete,231.82,3
+2026-04-15,10603,386,Footwear,United Kingdom,Complete,64.21,2
+2026-11-28,10604,288,Outerwear,Spain,Returned,258.53,3
+2026-12-07,10605,25,Outerwear,Netherlands,Complete,307.66,3
+2026-10-10,10606,28,Footwear,Italy,Complete,211.86,4
+2026-04-26,10607,325,Accessories,Spain,Cancelled,309.82,3
+2026-08-18,10608,91,Footwear,Germany,Complete,244.5,1
+2026-07-13,10609,21,Outerwear,Italy,Returned,110.31,2
+2026-10-27,10610,434,Accessories,Switzerland,Complete,167.9,2
+2026-01-21,10611,79,Accessories,Switzerland,Cancelled,210.45,3
+2026-09-09,10612,405,Accessories,France,Cancelled,125.59,2
+2026-04-05,10613,267,Footwear,Germany,Complete,189.78,4
+2026-02-17,10614,179,Apparel,Spain,Cancelled,129.59,3
+2026-05-31,10615,112,Outerwear,Switzerland,Complete,225.65,4
+2026-05-04,10616,329,Apparel,Switzerland,Cancelled,287.41,4
+2026-02-28,10617,198,Accessories,Italy,Complete,294.73,3
+2026-09-21,10618,412,Outerwear,Belgium,Complete,119.48,2
+2026-06-14,10619,264,Footwear,France,Complete,311.91,1
+2026-11-17,10620,34,Apparel,Spain,Cancelled,155.9,1
+2026-04-16,10621,276,Outerwear,France,Cancelled,230.52,1
+2026-08-24,10622,368,Accessories,Switzerland,Complete,55.88,2
+2026-05-09,10623,286,Footwear,Spain,Complete,151.18,4
+2026-11-19,10624,208,Outerwear,United Kingdom,Complete,146.01,1
+2026-10-01,10625,4,Footwear,Switzerland,Cancelled,276.75,3
+2026-09-15,10626,55,Accessories,Italy,Returned,59.65,4
+2026-07-15,10627,203,Footwear,Belgium,Complete,187.04,2
+2026-07-20,10628,408,Accessories,Germany,Complete,228.03,3
+2026-01-06,10629,284,Apparel,France,Complete,36.43,4
+2026-10-03,10630,281,Footwear,Italy,Complete,248.26,3
+2026-04-19,10631,212,Apparel,Germany,Complete,97.92,3
+2026-04-10,10632,59,Apparel,Switzerland,Returned,166.46,1
+2026-05-29,10633,344,Footwear,Italy,Complete,91.26,4
+2026-06-19,10634,183,Apparel,Spain,Complete,116.26,1
+2026-04-10,10635,163,Outerwear,Belgium,Complete,210.66,3
+2026-10-27,10636,79,Accessories,United Kingdom,Complete,83.06,3
+2026-05-07,10637,403,Apparel,Netherlands,Complete,274.43,2
+2026-12-14,10638,376,Accessories,Belgium,Complete,161.93,3
+2026-09-07,10639,283,Footwear,Germany,Cancelled,207.89,3
+2026-03-13,10640,276,Apparel,Italy,Cancelled,287.61,1
+2026-02-08,10641,10,Footwear,Netherlands,Returned,95.64,1
+2026-10-10,10642,134,Outerwear,Germany,Complete,146.86,3
+2026-03-10,10643,238,Footwear,Netherlands,Complete,178.12,2
+2026-11-11,10644,351,Apparel,Germany,Complete,80.38,2
+2026-09-05,10645,184,Footwear,Spain,Complete,101.05,3
+2026-07-09,10646,120,Footwear,Spain,Returned,293.7,3
+2026-07-18,10647,241,Outerwear,Switzerland,Complete,314.47,3
+2026-02-22,10648,361,Accessories,Italy,Returned,190.14,2
+2026-07-12,10649,335,Outerwear,United Kingdom,Returned,221.2,1
+2026-09-22,10650,129,Outerwear,Spain,Returned,150.67,3
+2026-09-07,10651,406,Outerwear,Switzerland,Returned,286.38,4
+2026-03-26,10652,118,Footwear,Italy,Complete,77.82,2
+2026-07-05,10653,309,Footwear,Spain,Complete,266.18,1
+2026-09-04,10654,346,Outerwear,Belgium,Complete,203.38,4
+2026-01-12,10655,125,Footwear,Germany,Returned,203.82,2
+2026-11-19,10656,263,Footwear,Germany,Complete,82.41,2
+2026-09-22,10657,208,Footwear,Italy,Complete,96.73,4
+2026-09-04,10658,88,Apparel,Netherlands,Returned,75.67,2
+2026-11-16,10659,338,Accessories,Germany,Cancelled,230.39,4
+2026-11-02,10660,303,Footwear,Spain,Complete,144.86,1
+2026-01-09,10661,104,Outerwear,Germany,Returned,62.45,4
+2026-11-11,10662,308,Footwear,France,Complete,172.44,2
+2026-11-05,10663,277,Footwear,Netherlands,Returned,154.89,1
+2026-09-29,10664,220,Apparel,Belgium,Complete,134.9,1
+2026-08-06,10665,69,Accessories,Belgium,Complete,294.37,1
+2026-05-26,10666,307,Outerwear,Italy,Complete,36.56,1
+2026-10-23,10667,268,Footwear,Switzerland,Complete,221.55,3
+2026-07-29,10668,186,Footwear,Germany,Complete,220.7,3
+2026-05-14,10669,438,Outerwear,United Kingdom,Returned,113.53,4
+2026-04-15,10670,212,Outerwear,Germany,Complete,194.34,4
+2026-05-10,10671,158,Accessories,Netherlands,Cancelled,74.35,1
+2026-04-28,10672,229,Apparel,France,Complete,179.88,3
+2026-10-09,10673,315,Footwear,Germany,Complete,309.9,1
+2026-02-16,10674,422,Apparel,Belgium,Returned,159.08,1
+2026-05-15,10675,114,Accessories,France,Returned,45.76,4
+2026-07-25,10676,315,Accessories,Switzerland,Complete,217.48,4
+2026-01-06,10677,104,Accessories,Spain,Complete,258.43,2
+2026-11-11,10678,87,Footwear,United Kingdom,Complete,221.68,2
+2026-02-14,10679,142,Outerwear,United Kingdom,Cancelled,147.62,2
+2026-09-23,10680,8,Footwear,France,Returned,116.08,3
+2026-06-27,10681,418,Accessories,Spain,Returned,309.47,4
+2026-07-26,10682,295,Footwear,Italy,Complete,151.03,1
+2026-10-14,10683,38,Accessories,United Kingdom,Complete,263.84,3
+2026-10-03,10684,417,Accessories,Belgium,Complete,195.5,2
+2026-06-23,10685,398,Outerwear,Belgium,Returned,280.68,4
+2026-03-01,10686,133,Footwear,Netherlands,Cancelled,259.77,2
+2026-12-13,10687,360,Apparel,United Kingdom,Complete,307.3,1
+2026-05-15,10688,128,Accessories,France,Complete,227.0,3
+2026-02-08,10689,284,Apparel,Belgium,Complete,135.76,3
+2026-04-04,10690,383,Apparel,Belgium,Cancelled,91.9,2
+2026-05-16,10691,106,Apparel,Spain,Complete,273.36,3
+2026-03-21,10692,399,Footwear,France,Complete,227.61,4
+2026-11-11,10693,4,Footwear,Belgium,Complete,211.89,4
+2026-10-22,10694,445,Accessories,Belgium,Complete,315.55,3
+2026-07-23,10695,114,Apparel,Switzerland,Returned,262.79,4
+2026-10-04,10696,17,Accessories,Netherlands,Cancelled,256.13,4
+2026-03-03,10697,358,Outerwear,United Kingdom,Cancelled,37.4,2
+2026-07-14,10698,298,Footwear,United Kingdom,Complete,209.64,3
+2026-04-06,10699,281,Accessories,Spain,Complete,169.33,3
+2026-07-07,10700,95,Outerwear,Netherlands,Complete,154.44,3
+2026-07-06,10701,438,Outerwear,Italy,Complete,86.27,2
+2026-10-22,10702,352,Apparel,France,Cancelled,111.94,2
+2026-10-12,10703,222,Outerwear,Spain,Complete,263.01,2
+2026-08-31,10704,413,Footwear,Germany,Complete,177.39,3
+2026-09-07,10705,154,Accessories,Switzerland,Complete,63.21,2
+2026-01-31,10706,111,Accessories,Belgium,Cancelled,62.45,3
+2026-05-14,10707,185,Accessories,Italy,Complete,40.65,1
+2026-06-29,10708,445,Apparel,Germany,Complete,136.21,4
+2026-08-17,10709,41,Outerwear,Italy,Complete,215.04,2
+2026-03-27,10710,328,Accessories,Netherlands,Cancelled,209.51,4
+2026-02-06,10711,41,Apparel,United Kingdom,Complete,124.34,3
+2026-05-17,10712,310,Outerwear,Italy,Complete,257.58,3
+2026-10-28,10713,267,Outerwear,Netherlands,Complete,87.41,1
+2026-03-06,10714,373,Apparel,Italy,Cancelled,234.7,1
+2026-04-18,10715,86,Outerwear,France,Complete,53.18,4
+2026-10-08,10716,28,Footwear,Netherlands,Returned,253.02,1
+2026-02-23,10717,135,Apparel,France,Cancelled,300.5,4
+2026-06-08,10718,118,Apparel,Italy,Complete,213.55,2
+2026-09-27,10719,430,Apparel,Switzerland,Complete,224.11,3
+2026-09-01,10720,240,Accessories,Belgium,Complete,311.32,2
+2026-10-30,10721,306,Outerwear,Netherlands,Returned,217.34,3
+2026-06-27,10722,247,Apparel,France,Complete,122.74,4
+2026-05-14,10723,80,Accessories,Switzerland,Complete,184.15,2
+2026-06-26,10724,147,Outerwear,Switzerland,Cancelled,297.8,4
+2026-06-03,10725,5,Outerwear,Italy,Returned,100.9,1
+2026-10-08,10726,192,Apparel,Netherlands,Returned,159.58,2
+2026-03-25,10727,367,Outerwear,Netherlands,Complete,109.95,4
+2026-11-17,10728,123,Accessories,Italy,Cancelled,246.73,3
+2026-07-31,10729,97,Footwear,Germany,Complete,117.53,4
+2026-11-13,10730,232,Accessories,Belgium,Complete,126.38,2
+2026-01-26,10731,274,Footwear,Germany,Complete,115.4,2
+2026-08-13,10732,373,Footwear,Spain,Complete,77.94,4
+2026-04-22,10733,176,Outerwear,Italy,Complete,319.42,4
+2026-01-17,10734,170,Footwear,Germany,Complete,110.95,4
+2026-02-06,10735,279,Outerwear,Germany,Complete,290.27,3
+2026-07-15,10736,425,Footwear,France,Cancelled,105.95,4
+2026-05-07,10737,378,Footwear,Spain,Complete,244.57,1
+2026-09-24,10738,341,Apparel,Belgium,Complete,229.21,3
+2026-06-15,10739,82,Footwear,France,Complete,172.15,3
+2026-04-12,10740,185,Footwear,Spain,Complete,102.25,4
+2026-06-16,10741,8,Apparel,Italy,Returned,69.1,2
+2026-01-05,10742,22,Outerwear,Germany,Complete,254.68,2
+2026-03-22,10743,256,Footwear,United Kingdom,Cancelled,52.11,3
+2026-11-27,10744,79,Footwear,Germany,Complete,101.31,3
+2026-08-13,10745,376,Apparel,Switzerland,Cancelled,142.66,2
+2026-05-09,10746,21,Outerwear,Belgium,Returned,118.99,4
+2026-04-08,10747,291,Apparel,United Kingdom,Complete,243.73,3
+2026-11-03,10748,441,Apparel,France,Returned,79.18,3
+2026-05-15,10749,278,Accessories,Belgium,Complete,256.14,4
+2026-04-05,10750,10,Accessories,Spain,Complete,240.49,4
+2026-04-08,10751,269,Outerwear,Germany,Returned,115.69,4
+2026-11-25,10752,165,Footwear,France,Returned,222.78,1
+2026-03-08,10753,92,Footwear,Spain,Complete,173.33,1
+2026-01-17,10754,293,Outerwear,Belgium,Returned,212.83,3
+2026-01-26,10755,188,Apparel,France,Complete,300.11,2
+2026-12-02,10756,252,Footwear,Belgium,Cancelled,52.3,4
+2026-07-08,10757,407,Footwear,Italy,Returned,46.59,1
+2026-06-05,10758,40,Apparel,France,Complete,241.67,4
+2026-04-08,10759,99,Apparel,Germany,Returned,248.52,4
+2026-02-24,10760,393,Accessories,Belgium,Cancelled,224.59,1
+2026-03-27,10761,406,Apparel,Netherlands,Returned,131.19,2
+2026-10-01,10762,308,Outerwear,United Kingdom,Complete,191.77,3
+2026-07-10,10763,212,Outerwear,United Kingdom,Returned,103.61,2
+2026-07-12,10764,393,Accessories,United Kingdom,Complete,162.54,4
+2026-01-01,10765,372,Footwear,Italy,Returned,39.65,2
+2026-06-04,10766,4,Accessories,Spain,Complete,278.88,1
+2026-05-22,10767,284,Apparel,France,Complete,166.21,2
+2026-03-12,10768,136,Accessories,Spain,Complete,108.03,3
+2026-02-17,10769,293,Outerwear,Spain,Cancelled,57.0,3
+2026-09-05,10770,89,Outerwear,France,Returned,218.04,1
+2026-10-23,10771,196,Footwear,Switzerland,Complete,134.16,4
+2026-08-02,10772,445,Footwear,Spain,Cancelled,221.04,1
+2026-11-21,10773,399,Outerwear,Switzerland,Complete,184.45,3
+2026-10-04,10774,290,Apparel,United Kingdom,Returned,233.86,2
+2026-01-26,10775,345,Outerwear,Belgium,Returned,198.95,1
+2026-04-24,10776,222,Accessories,Netherlands,Complete,72.67,1
+2026-09-01,10777,293,Footwear,Netherlands,Complete,59.25,4
+2026-03-08,10778,391,Apparel,Belgium,Returned,91.46,4
+2026-11-30,10779,293,Apparel,Spain,Complete,55.42,4
+2026-06-15,10780,351,Footwear,France,Cancelled,152.87,3
+2026-06-28,10781,98,Accessories,United Kingdom,Returned,221.79,3
+2026-03-28,10782,180,Outerwear,Germany,Complete,47.79,2
+2026-04-13,10783,351,Accessories,Germany,Cancelled,278.04,1
+2026-01-28,10784,125,Apparel,Italy,Complete,132.83,1
+2026-06-06,10785,231,Outerwear,Switzerland,Complete,94.57,2
+2026-04-15,10786,280,Accessories,Belgium,Returned,243.03,2
+2026-12-09,10787,10,Outerwear,Switzerland,Complete,83.54,3
+2026-04-13,10788,405,Accessories,Switzerland,Complete,221.61,1
+2026-02-04,10789,199,Accessories,United Kingdom,Complete,40.44,4
+2026-04-29,10790,195,Footwear,United Kingdom,Complete,282.03,1
+2026-04-06,10791,102,Outerwear,Switzerland,Complete,105.51,3
+2026-06-20,10792,251,Outerwear,Germany,Complete,133.83,3
+2026-07-01,10793,321,Accessories,Spain,Returned,113.63,1
+2026-11-17,10794,132,Outerwear,Switzerland,Returned,305.5,2
+2026-03-19,10795,175,Outerwear,Germany,Complete,243.02,2
+2026-08-02,10796,124,Apparel,Netherlands,Complete,294.27,3
+2026-08-18,10797,278,Apparel,Spain,Cancelled,74.49,2
+2026-03-12,10798,159,Apparel,Netherlands,Complete,222.03,2
+2026-06-12,10799,35,Footwear,Germany,Complete,274.26,2
+2026-01-16,10800,392,Accessories,Netherlands,Complete,121.45,3
+2026-03-19,10801,399,Apparel,France,Complete,87.65,3
+2026-11-07,10802,291,Apparel,Spain,Complete,230.9,3
+2026-02-10,10803,353,Outerwear,Germany,Returned,276.15,4
+2026-11-29,10804,192,Apparel,Netherlands,Complete,170.05,2
+2026-04-09,10805,116,Footwear,Netherlands,Complete,298.75,4
+2026-04-24,10806,381,Apparel,Spain,Complete,85.47,4
+2026-11-12,10807,251,Accessories,Belgium,Complete,156.85,1
+2026-11-08,10808,377,Outerwear,United Kingdom,Complete,209.28,1
+2026-09-24,10809,56,Outerwear,Belgium,Complete,285.17,2
+2026-09-23,10810,276,Outerwear,Switzerland,Returned,145.41,1
+2026-04-08,10811,150,Outerwear,Netherlands,Complete,255.5,3
+2026-08-25,10812,86,Outerwear,Italy,Returned,296.92,2
+2026-08-26,10813,425,Outerwear,France,Cancelled,177.69,2
+2026-10-27,10814,357,Apparel,Netherlands,Complete,127.19,1
+2026-04-02,10815,233,Apparel,Belgium,Complete,106.27,2
+2026-03-05,10816,47,Footwear,Belgium,Cancelled,138.44,4
+2026-09-19,10817,314,Apparel,Netherlands,Returned,143.47,2
+2026-06-21,10818,290,Apparel,Germany,Complete,85.98,1
+2026-08-03,10819,158,Accessories,Belgium,Complete,213.54,1
+2026-03-09,10820,104,Footwear,Italy,Complete,165.71,4
+2026-10-06,10821,414,Footwear,Belgium,Complete,96.81,4
+2026-08-21,10822,210,Outerwear,France,Returned,206.03,2
+2026-10-08,10823,143,Apparel,Switzerland,Complete,77.25,3
+2026-01-19,10824,75,Footwear,Italy,Complete,297.31,1
+2026-02-25,10825,214,Apparel,Germany,Cancelled,116.05,2
+2026-08-22,10826,384,Accessories,Switzerland,Complete,254.03,3
+2026-07-08,10827,195,Footwear,Netherlands,Returned,53.5,4
+2026-03-10,10828,63,Accessories,United Kingdom,Returned,152.92,2
+2026-04-18,10829,314,Footwear,France,Returned,242.97,1
+2026-09-05,10830,371,Accessories,Netherlands,Returned,276.62,3
+2026-09-27,10831,295,Accessories,Germany,Returned,195.35,4
+2026-09-10,10832,414,Apparel,Spain,Cancelled,117.79,2
+2026-01-01,10833,61,Footwear,Belgium,Cancelled,262.07,2
+2026-11-12,10834,213,Outerwear,Switzerland,Complete,134.65,2
+2026-01-06,10835,328,Apparel,Italy,Complete,260.21,3
+2026-06-03,10836,260,Accessories,Switzerland,Complete,230.46,3
+2026-07-22,10837,371,Footwear,Germany,Complete,129.2,3
+2026-12-11,10838,246,Outerwear,Switzerland,Cancelled,73.69,2
+2026-11-18,10839,236,Accessories,Belgium,Complete,299.42,1
+2026-09-24,10840,154,Accessories,Switzerland,Complete,199.56,3
+2026-07-01,10841,34,Apparel,Italy,Complete,131.66,4
+2026-11-17,10842,274,Apparel,Netherlands,Complete,204.63,3
+2026-06-11,10843,364,Footwear,Italy,Complete,59.74,2
+2026-07-10,10844,232,Accessories,Spain,Returned,121.16,1
+2026-07-11,10845,402,Footwear,Spain,Complete,161.48,1
+2026-09-05,10846,257,Apparel,Spain,Complete,298.24,3
+2026-06-17,10847,74,Footwear,Germany,Complete,241.5,4
+2026-07-18,10848,366,Footwear,Switzerland,Complete,300.72,1
+2026-06-20,10849,240,Footwear,France,Returned,253.36,3
+2026-01-12,10850,296,Accessories,Spain,Complete,92.16,3
+2026-05-22,10851,273,Accessories,Belgium,Cancelled,68.53,2
+2026-03-22,10852,141,Footwear,Switzerland,Returned,194.49,1
+2026-04-16,10853,278,Accessories,United Kingdom,Complete,75.34,3
+2026-10-21,10854,126,Apparel,France,Complete,209.78,3
+2026-10-04,10855,228,Footwear,Germany,Complete,169.16,1
+2026-02-24,10856,197,Footwear,France,Complete,146.7,4
+2026-11-12,10857,183,Accessories,United Kingdom,Complete,238.18,1
+2026-08-27,10858,291,Apparel,France,Cancelled,168.46,4
+2026-06-08,10859,351,Outerwear,Belgium,Complete,305.02,2
+2026-11-12,10860,133,Accessories,Netherlands,Complete,234.39,3
+2026-06-16,10861,233,Outerwear,Switzerland,Complete,170.47,3
+2026-09-03,10862,237,Apparel,Italy,Complete,207.27,2
+2026-09-18,10863,53,Outerwear,France,Complete,193.5,1
+2026-06-04,10864,273,Outerwear,Netherlands,Returned,152.83,2
+2026-10-08,10865,82,Outerwear,Netherlands,Complete,132.1,4
+2026-08-11,10866,291,Accessories,Spain,Complete,223.84,1
+2026-10-21,10867,429,Outerwear,France,Returned,204.88,3
+2026-10-12,10868,50,Outerwear,Germany,Complete,307.43,1
+2026-11-03,10869,56,Outerwear,United Kingdom,Complete,218.82,1
+2026-02-16,10870,112,Apparel,Switzerland,Complete,223.35,4
+2026-09-30,10871,150,Outerwear,Belgium,Complete,93.61,3
+2026-06-03,10872,292,Accessories,Netherlands,Cancelled,315.04,3
+2026-02-15,10873,299,Footwear,Netherlands,Complete,277.96,1
+2026-07-09,10874,282,Footwear,Switzerland,Cancelled,194.61,3
+2026-02-26,10875,441,Accessories,Switzerland,Complete,158.04,4
+2026-11-17,10876,163,Outerwear,Netherlands,Complete,159.03,2
+2026-12-06,10877,89,Outerwear,Germany,Complete,193.3,3
+2026-08-02,10878,79,Accessories,Germany,Complete,38.31,1
+2026-03-15,10879,370,Outerwear,Netherlands,Complete,59.13,4
+2026-08-22,10880,404,Outerwear,Germany,Complete,180.18,4
+2026-07-16,10881,182,Apparel,Germany,Complete,207.3,4
+2026-05-02,10882,365,Accessories,Netherlands,Returned,199.26,1
+2026-01-20,10883,291,Outerwear,United Kingdom,Complete,200.38,1
+2026-03-14,10884,374,Accessories,Belgium,Returned,57.3,1
+2026-05-06,10885,242,Footwear,Italy,Returned,50.04,3
+2026-10-01,10886,399,Footwear,Belgium,Complete,181.11,4
+2026-10-21,10887,376,Accessories,Netherlands,Complete,308.77,3
+2026-05-29,10888,86,Footwear,Italy,Cancelled,258.73,3
+2026-02-01,10889,323,Outerwear,Germany,Returned,49.71,3
+2026-11-16,10890,14,Accessories,Belgium,Complete,71.14,1
+2026-05-23,10891,130,Apparel,Italy,Complete,279.49,1
+2026-02-27,10892,310,Apparel,Germany,Cancelled,162.3,2
+2026-05-14,10893,401,Apparel,Belgium,Complete,262.82,1
+2026-06-25,10894,44,Apparel,Germany,Complete,249.54,4
+2026-07-16,10895,122,Outerwear,Germany,Complete,199.66,3
+2026-01-28,10896,329,Accessories,France,Complete,82.77,4
+2026-09-01,10897,155,Outerwear,Spain,Complete,229.8,4
+2026-08-31,10898,135,Apparel,Netherlands,Complete,117.31,4
+2026-07-15,10899,348,Accessories,Switzerland,Complete,296.55,3
+2026-08-10,10900,313,Accessories,United Kingdom,Complete,111.12,1
+2026-05-11,10901,336,Outerwear,Belgium,Cancelled,248.49,2
+2026-09-24,10902,173,Apparel,United Kingdom,Returned,38.01,1
+2026-02-04,10903,7,Outerwear,France,Returned,64.61,4
+2026-06-29,10904,113,Accessories,Italy,Complete,44.7,1
+2026-01-30,10905,305,Apparel,France,Cancelled,307.97,1
+2026-11-06,10906,67,Outerwear,Germany,Complete,233.26,3
+2026-05-31,10907,240,Footwear,Belgium,Complete,254.27,3
+2026-05-12,10908,83,Footwear,Italy,Complete,144.1,3
+2026-01-31,10909,133,Accessories,Germany,Complete,54.78,2
+2026-11-09,10910,202,Apparel,Belgium,Complete,76.0,4
+2026-04-22,10911,315,Footwear,Belgium,Cancelled,108.81,1
+2026-02-07,10912,37,Accessories,Belgium,Complete,290.51,2
+2026-12-01,10913,328,Footwear,Switzerland,Cancelled,146.29,2
+2026-06-18,10914,201,Footwear,Belgium,Complete,159.28,1
+2026-10-04,10915,116,Footwear,Netherlands,Cancelled,268.12,4
+2026-03-04,10916,291,Accessories,United Kingdom,Cancelled,121.31,1
+2026-11-20,10917,332,Footwear,United Kingdom,Returned,278.2,3
+2026-02-11,10918,431,Outerwear,Italy,Cancelled,92.89,1
+2026-07-16,10919,339,Apparel,Italy,Cancelled,146.18,1
+2026-11-19,10920,353,Accessories,Belgium,Complete,287.29,4
+2026-04-08,10921,72,Footwear,Spain,Complete,240.13,2
+2026-09-08,10922,200,Footwear,Italy,Complete,187.17,4
+2026-01-09,10923,19,Accessories,Switzerland,Complete,259.52,1
+2026-07-27,10924,61,Apparel,Belgium,Cancelled,283.01,2
+2026-10-24,10925,120,Footwear,Switzerland,Cancelled,75.35,1
+2026-08-30,10926,317,Footwear,Spain,Cancelled,219.9,1
+2026-03-30,10927,324,Footwear,Italy,Complete,165.01,2
+2026-10-30,10928,33,Footwear,France,Complete,204.57,2
+2026-02-02,10929,412,Apparel,Netherlands,Complete,266.28,4
+2026-06-16,10930,62,Apparel,United Kingdom,Complete,252.8,2
+2026-06-21,10931,33,Footwear,Italy,Complete,250.9,2
+2026-07-09,10932,284,Apparel,Belgium,Complete,298.82,1
+2026-03-10,10933,52,Outerwear,Germany,Complete,285.69,1
+2026-01-04,10934,4,Apparel,France,Cancelled,220.75,3
+2026-08-02,10935,356,Outerwear,Germany,Complete,75.78,3
+2026-09-25,10936,231,Outerwear,Spain,Complete,209.0,1
+2026-11-02,10937,93,Outerwear,France,Cancelled,270.55,3
+2026-06-28,10938,215,Footwear,Spain,Complete,68.49,1
+2026-11-13,10939,186,Apparel,Belgium,Cancelled,222.91,3
+2026-01-28,10940,100,Footwear,Germany,Cancelled,275.48,4
+2026-09-12,10941,91,Apparel,Switzerland,Complete,218.79,3
+2026-04-18,10942,223,Accessories,United Kingdom,Returned,264.47,4
+2026-01-23,10943,54,Footwear,Germany,Complete,258.87,4
+2026-09-21,10944,60,Footwear,Spain,Cancelled,161.77,3
+2026-08-03,10945,102,Accessories,Spain,Complete,127.95,1
+2026-05-02,10946,378,Outerwear,Spain,Complete,289.04,1
+2026-08-30,10947,300,Outerwear,Switzerland,Complete,76.31,4
+2026-04-02,10948,199,Accessories,Germany,Complete,240.15,3
+2026-05-19,10949,104,Accessories,Germany,Complete,232.28,1
+2026-05-24,10950,70,Footwear,Belgium,Complete,154.19,3
+2026-04-23,10951,152,Apparel,Germany,Returned,311.49,2
+2026-02-14,10952,211,Outerwear,Spain,Returned,169.94,4
+2026-05-23,10953,8,Outerwear,Spain,Complete,128.28,2
+2026-10-30,10954,77,Footwear,Netherlands,Complete,46.42,4
+2026-09-16,10955,18,Outerwear,Netherlands,Complete,265.77,1
+2026-08-20,10956,254,Apparel,France,Returned,249.63,4
+2026-04-22,10957,68,Accessories,Italy,Complete,219.58,1
+2026-01-09,10958,246,Accessories,Germany,Cancelled,165.9,1
+2026-08-21,10959,238,Apparel,Netherlands,Complete,260.11,3
+2026-11-17,10960,238,Footwear,France,Complete,289.63,3
+2026-09-29,10961,17,Accessories,Netherlands,Complete,233.95,2
+2026-12-17,10962,42,Accessories,Switzerland,Returned,304.42,3
+2026-01-27,10963,57,Outerwear,United Kingdom,Complete,211.45,3
+2026-07-07,10964,90,Footwear,Spain,Complete,314.66,2
+2026-10-04,10965,59,Outerwear,Spain,Cancelled,251.85,3
+2026-06-30,10966,137,Outerwear,Italy,Complete,53.06,3
+2026-08-20,10967,249,Footwear,Belgium,Cancelled,186.59,3
+2026-08-20,10968,318,Accessories,France,Complete,289.19,4
+2026-02-14,10969,42,Outerwear,Germany,Complete,308.1,1
+2026-02-25,10970,85,Accessories,France,Cancelled,77.17,2
+2026-04-15,10971,267,Footwear,Italy,Complete,311.33,2
+2026-08-31,10972,178,Outerwear,Belgium,Cancelled,218.74,3
+2026-04-07,10973,33,Footwear,Spain,Returned,218.73,4
+2026-10-24,10974,176,Accessories,Belgium,Returned,224.77,4
+2026-08-23,10975,156,Apparel,Italy,Complete,259.94,2
+2026-09-05,10976,191,Accessories,Switzerland,Complete,135.64,4
+2026-03-27,10977,317,Apparel,Italy,Complete,312.36,2
+2026-03-24,10978,122,Footwear,Switzerland,Complete,198.74,4
+2026-05-14,10979,190,Apparel,Spain,Returned,236.53,3
+2026-06-26,10980,76,Accessories,Belgium,Returned,313.01,3
+2026-03-04,10981,13,Outerwear,Belgium,Complete,305.12,3
+2026-03-21,10982,3,Accessories,Italy,Complete,290.35,2
+2026-10-17,10983,374,Outerwear,United Kingdom,Cancelled,67.01,4
+2026-01-21,10984,72,Footwear,Italy,Complete,149.46,2
+2026-08-17,10985,183,Footwear,United Kingdom,Complete,208.32,2
+2026-10-26,10986,270,Apparel,Italy,Complete,41.43,4
+2026-12-13,10987,344,Footwear,Netherlands,Complete,174.78,1
+2026-12-08,10988,185,Outerwear,Germany,Cancelled,278.33,3
+2026-07-17,10989,191,Footwear,Italy,Complete,135.14,4
+2026-10-15,10990,45,Apparel,Belgium,Cancelled,317.89,4
+2026-05-28,10991,84,Outerwear,Netherlands,Complete,273.12,1
+2026-03-15,10992,107,Accessories,Belgium,Returned,316.19,1
+2026-10-30,10993,388,Outerwear,France,Complete,151.7,3
+2026-08-01,10994,90,Outerwear,Germany,Complete,88.01,4
+2026-05-29,10995,284,Outerwear,Switzerland,Complete,272.86,3
+2026-09-10,10996,287,Outerwear,Spain,Complete,260.5,2
+2026-05-15,10997,154,Outerwear,France,Cancelled,224.79,3
+2026-08-02,10998,92,Outerwear,Spain,Complete,69.02,3
+2026-09-10,10999,35,Accessories,Belgium,Returned,159.28,3
+2026-11-18,11000,352,Outerwear,France,Complete,181.07,1
+2026-05-13,11001,84,Footwear,Germany,Complete,166.4,2
+2026-07-02,11002,84,Footwear,Italy,Complete,154.56,3
+2026-01-25,11003,149,Accessories,France,Returned,90.24,2
+2026-02-18,11004,307,Apparel,United Kingdom,Complete,270.64,3
+2026-05-19,11005,351,Accessories,France,Returned,200.31,2
+2026-01-07,11006,71,Accessories,United Kingdom,Complete,152.42,2
+2026-02-22,11007,112,Apparel,Spain,Complete,261.61,1
+2026-08-02,11008,236,Footwear,France,Complete,298.17,4
+2026-06-28,11009,160,Accessories,Germany,Complete,288.57,3
+2026-03-30,11010,364,Accessories,Switzerland,Cancelled,267.15,2
+2026-03-07,11011,439,Apparel,Spain,Complete,70.72,2
+2026-02-10,11012,218,Footwear,France,Complete,255.79,4
+2026-01-22,11013,101,Footwear,Switzerland,Cancelled,181.34,1
+2026-08-29,11014,61,Accessories,Switzerland,Complete,120.97,1
+2026-02-19,11015,401,Footwear,Spain,Returned,291.83,2
+2026-12-10,11016,180,Footwear,France,Complete,276.07,3
+2026-10-24,11017,179,Accessories,Germany,Returned,257.53,2
+2026-09-16,11018,292,Footwear,France,Returned,252.52,2
+2026-04-09,11019,145,Apparel,Switzerland,Cancelled,63.13,2
+2026-09-16,11020,436,Outerwear,United Kingdom,Cancelled,202.97,4
+2026-12-11,11021,55,Apparel,United Kingdom,Complete,155.87,2
+2026-07-28,11022,58,Accessories,France,Complete,66.44,2
+2026-09-11,11023,391,Accessories,Italy,Returned,240.81,1
+2026-06-17,11024,253,Footwear,Netherlands,Complete,165.23,3
+2026-08-16,11025,116,Outerwear,Italy,Complete,88.8,1
+2026-09-01,11026,348,Accessories,Germany,Complete,319.64,4
+2026-12-11,11027,54,Outerwear,Belgium,Returned,222.69,1
+2026-03-03,11028,74,Outerwear,Netherlands,Cancelled,203.31,1
+2026-03-28,11029,34,Accessories,Spain,Complete,92.08,4
+2026-03-04,11030,120,Outerwear,Belgium,Complete,252.97,3
+2026-11-26,11031,205,Accessories,Belgium,Cancelled,206.9,4
+2026-09-06,11032,262,Accessories,Germany,Complete,65.79,3
+2026-09-08,11033,255,Apparel,Germany,Complete,63.39,1
+2026-02-04,11034,256,Footwear,Germany,Complete,207.31,3
+2026-03-20,11035,156,Footwear,France,Cancelled,249.21,4
+2026-08-27,11036,104,Accessories,Belgium,Complete,178.87,3
+2026-10-04,11037,280,Footwear,Switzerland,Complete,285.84,1
+2026-07-16,11038,231,Accessories,Netherlands,Complete,166.0,1
+2026-04-01,11039,286,Accessories,Germany,Complete,157.74,3
+2026-07-19,11040,250,Footwear,Belgium,Cancelled,192.83,4
+2026-09-01,11041,288,Apparel,Switzerland,Complete,110.07,4
+2026-11-12,11042,347,Accessories,Italy,Complete,52.51,1
+2026-03-07,11043,429,Accessories,United Kingdom,Cancelled,201.43,3
+2026-07-14,11044,50,Outerwear,United Kingdom,Complete,152.4,1
+2026-12-05,11045,126,Apparel,Spain,Cancelled,123.95,1
+2026-02-03,11046,445,Accessories,France,Complete,83.39,3
+2026-01-20,11047,236,Outerwear,Netherlands,Complete,40.81,4
+2026-10-29,11048,12,Accessories,Netherlands,Returned,146.24,1
+2026-09-08,11049,52,Apparel,United Kingdom,Complete,178.29,3
+2026-03-27,11050,315,Accessories,United Kingdom,Complete,92.5,1
+2026-10-02,11051,110,Accessories,Italy,Complete,119.74,4
+2026-04-26,11052,320,Footwear,France,Returned,131.0,1
+2026-10-18,11053,411,Outerwear,Netherlands,Complete,133.99,1
+2026-11-30,11054,422,Accessories,Italy,Complete,224.09,3
+2026-04-13,11055,213,Outerwear,Italy,Returned,181.88,2
+2026-01-10,11056,322,Apparel,Belgium,Complete,223.33,4
+2026-05-18,11057,327,Outerwear,Switzerland,Returned,92.18,4
+2026-03-17,11058,124,Apparel,Italy,Complete,151.92,1
+2026-11-21,11059,105,Outerwear,Italy,Complete,219.12,3
+2026-11-04,11060,121,Outerwear,Spain,Complete,77.74,1
+2026-05-06,11061,409,Accessories,Belgium,Complete,194.55,4
+2026-08-05,11062,332,Footwear,Spain,Complete,112.72,1
+2026-05-13,11063,405,Accessories,Germany,Cancelled,277.97,4
+2026-01-11,11064,29,Footwear,United Kingdom,Returned,119.92,1
+2026-07-28,11065,187,Footwear,Netherlands,Cancelled,275.18,2
+2026-02-27,11066,293,Footwear,Italy,Complete,287.1,2
+2026-11-04,11067,63,Accessories,United Kingdom,Returned,245.11,2
+2026-08-05,11068,112,Apparel,France,Complete,96.02,3
+2026-08-14,11069,210,Accessories,Switzerland,Complete,187.04,1
+2026-06-12,11070,280,Outerwear,Belgium,Cancelled,105.21,3
+2026-03-16,11071,186,Outerwear,United Kingdom,Complete,41.01,1
+2026-12-06,11072,410,Footwear,Spain,Complete,192.53,3
+2026-11-24,11073,359,Accessories,France,Returned,282.08,4
+2026-07-18,11074,5,Outerwear,Italy,Complete,60.72,2
+2026-06-02,11075,108,Apparel,Belgium,Cancelled,125.4,4
+2026-01-18,11076,141,Footwear,Belgium,Complete,245.03,3
+2026-08-05,11077,449,Footwear,Germany,Cancelled,109.38,1
+2026-06-30,11078,216,Accessories,Belgium,Cancelled,42.8,1
+2026-11-25,11079,329,Apparel,Belgium,Cancelled,73.79,4
+2026-04-13,11080,322,Accessories,United Kingdom,Returned,58.44,2
+2026-05-08,11081,265,Apparel,Netherlands,Complete,163.67,2
+2026-05-14,11082,89,Accessories,Italy,Complete,59.05,3
+2026-04-04,11083,202,Outerwear,Spain,Complete,305.21,2
+2026-02-15,11084,237,Apparel,Italy,Cancelled,277.77,1
+2026-07-25,11085,317,Outerwear,Italy,Complete,60.38,3
+2026-03-29,11086,291,Footwear,Switzerland,Cancelled,184.86,4
+2026-12-11,11087,254,Footwear,Spain,Cancelled,92.9,3
+2026-05-28,11088,383,Outerwear,Netherlands,Complete,157.92,2
+2026-11-04,11089,111,Accessories,Spain,Complete,86.41,2
+2026-01-15,11090,149,Accessories,Spain,Returned,163.53,2
+2026-07-09,11091,299,Outerwear,France,Complete,168.63,3
+2026-07-23,11092,352,Apparel,Netherlands,Cancelled,155.64,3
+2026-02-07,11093,49,Footwear,Switzerland,Complete,300.35,4
+2026-07-01,11094,311,Footwear,Switzerland,Complete,178.79,4
+2026-06-04,11095,203,Accessories,Germany,Returned,46.72,2
+2026-05-14,11096,87,Outerwear,United Kingdom,Complete,72.6,3
+2026-09-29,11097,222,Apparel,Italy,Complete,124.28,2
+2026-09-13,11098,447,Accessories,United Kingdom,Complete,115.63,3
+2026-11-10,11099,425,Accessories,United Kingdom,Complete,289.41,3
+2026-09-09,11100,392,Apparel,Belgium,Complete,88.84,1
+2026-04-28,11101,94,Footwear,Belgium,Complete,81.61,4
+2026-08-12,11102,60,Outerwear,Switzerland,Complete,136.61,4
+2026-08-23,11103,253,Footwear,Germany,Complete,134.64,2
+2026-05-26,11104,93,Apparel,Italy,Returned,288.9,2
+2026-10-26,11105,3,Apparel,Netherlands,Complete,105.15,4
+2026-12-13,11106,49,Accessories,Switzerland,Complete,229.17,1
+2026-07-21,11107,192,Footwear,United Kingdom,Complete,43.23,4
+2026-12-04,11108,246,Outerwear,Italy,Returned,222.53,3
+2026-01-23,11109,336,Outerwear,United Kingdom,Cancelled,319.95,2
+2026-04-19,11110,442,Footwear,Italy,Complete,262.47,1
+2026-10-08,11111,309,Outerwear,France,Complete,107.72,2
+2026-07-24,11112,46,Footwear,Spain,Complete,145.72,4
+2026-05-26,11113,332,Apparel,France,Complete,174.89,4
+2026-06-08,11114,351,Apparel,United Kingdom,Cancelled,62.39,3
+2026-09-20,11115,103,Outerwear,Belgium,Complete,170.79,4
+2026-02-16,11116,388,Outerwear,United Kingdom,Returned,88.11,4
+2026-02-17,11117,21,Accessories,Belgium,Cancelled,98.91,2
+2026-09-11,11118,270,Footwear,Italy,Complete,159.65,4
+2026-06-03,11119,77,Apparel,Italy,Complete,184.08,3
+2026-10-19,11120,25,Footwear,Switzerland,Returned,65.68,4
+2026-07-31,11121,49,Outerwear,Italy,Complete,107.64,1
+2026-09-15,11122,9,Footwear,Belgium,Complete,259.06,4
+2026-01-24,11123,43,Outerwear,Italy,Complete,202.35,4
+2026-12-10,11124,231,Accessories,United Kingdom,Complete,95.15,1
+2026-11-06,11125,133,Footwear,Netherlands,Returned,40.11,4
+2026-03-01,11126,7,Apparel,Belgium,Complete,232.16,4
+2026-06-05,11127,317,Accessories,Netherlands,Complete,59.98,2
+2026-01-08,11128,98,Footwear,Switzerland,Cancelled,311.6,1
+2026-04-18,11129,247,Apparel,Spain,Complete,275.0,2
+2026-02-14,11130,155,Outerwear,Germany,Complete,155.24,1
+2026-03-27,11131,79,Outerwear,Belgium,Complete,40.59,4
+2026-10-27,11132,125,Apparel,Italy,Returned,271.39,4
+2026-01-27,11133,171,Footwear,France,Cancelled,276.57,4
+2026-08-01,11134,435,Outerwear,Italy,Complete,173.94,4
+2026-09-20,11135,303,Outerwear,Spain,Cancelled,52.3,1
+2026-08-05,11136,296,Accessories,France,Complete,289.47,4
+2026-08-31,11137,60,Outerwear,United Kingdom,Complete,233.79,1
+2026-03-24,11138,148,Apparel,Belgium,Complete,159.86,2
+2026-10-28,11139,351,Accessories,Belgium,Complete,286.7,4
+2026-08-02,11140,427,Accessories,Belgium,Complete,212.23,3
+2026-02-14,11141,342,Outerwear,Germany,Complete,91.85,4
+2026-02-21,11142,407,Outerwear,Belgium,Complete,101.89,1
+2026-01-10,11143,184,Accessories,United Kingdom,Cancelled,80.2,1
+2026-02-02,11144,173,Outerwear,France,Returned,99.61,2
+2026-09-07,11145,133,Accessories,United Kingdom,Complete,254.48,3
+2026-03-19,11146,437,Footwear,Switzerland,Complete,262.71,1
+2026-02-24,11147,401,Footwear,Switzerland,Returned,65.04,1
+2026-04-16,11148,186,Apparel,Italy,Cancelled,160.83,4
+2026-02-20,11149,79,Accessories,United Kingdom,Complete,70.05,2
+2026-08-13,11150,213,Footwear,Spain,Complete,132.28,2
+2026-02-13,11151,137,Accessories,Netherlands,Complete,214.39,2
+2026-03-19,11152,386,Outerwear,Spain,Complete,263.5,4
+2026-07-29,11153,235,Accessories,Switzerland,Complete,76.49,1
+2026-09-22,11154,36,Footwear,United Kingdom,Complete,149.47,2
+2026-08-11,11155,32,Outerwear,Switzerland,Cancelled,297.92,2
+2026-10-22,11156,30,Accessories,Netherlands,Complete,287.45,3
+2026-06-10,11157,177,Footwear,Italy,Returned,208.96,2
+2026-07-26,11158,229,Apparel,Belgium,Cancelled,133.4,4
+2026-04-12,11159,155,Footwear,Switzerland,Returned,130.33,2
+2026-09-24,11160,277,Accessories,Spain,Complete,180.83,3
+2026-09-24,11161,175,Apparel,Switzerland,Complete,288.74,3
+2026-05-04,11162,427,Accessories,Netherlands,Returned,66.48,1
+2026-07-10,11163,133,Accessories,France,Complete,250.62,1
+2026-08-18,11164,153,Footwear,Belgium,Complete,315.14,2
+2026-06-29,11165,154,Accessories,Germany,Cancelled,142.63,2
+2026-02-23,11166,168,Apparel,United Kingdom,Complete,62.93,4
+2026-07-30,11167,42,Footwear,Switzerland,Complete,288.23,4
+2026-04-20,11168,229,Footwear,United Kingdom,Cancelled,184.98,4
+2026-05-16,11169,300,Outerwear,Netherlands,Complete,231.37,4
+2026-08-02,11170,422,Apparel,Germany,Returned,71.23,4
+2026-03-08,11171,361,Footwear,Spain,Complete,169.91,2
+2026-10-14,11172,190,Footwear,Netherlands,Complete,69.45,3
+2026-01-21,11173,268,Apparel,France,Complete,121.9,3
+2026-06-05,11174,151,Outerwear,Switzerland,Complete,75.51,4
+2026-01-25,11175,157,Accessories,Spain,Complete,268.45,4
+2026-01-02,11176,63,Accessories,France,Complete,154.01,3
+2026-10-17,11177,232,Accessories,Netherlands,Complete,272.82,2
+2026-03-12,11178,259,Outerwear,Belgium,Cancelled,162.99,3
+2026-02-15,11179,410,Outerwear,Netherlands,Complete,291.57,3
+2026-10-04,11180,24,Outerwear,Italy,Cancelled,60.23,2
+2026-01-13,11181,293,Accessories,France,Cancelled,194.42,2
+2026-11-13,11182,278,Footwear,Spain,Complete,178.25,1
+2026-03-03,11183,338,Apparel,Switzerland,Complete,259.23,2
+2026-10-24,11184,228,Footwear,United Kingdom,Complete,202.83,4
+2026-01-12,11185,175,Outerwear,Germany,Complete,41.86,3
+2026-07-15,11186,132,Footwear,France,Complete,189.41,3
+2026-03-15,11187,94,Accessories,France,Complete,122.44,4
+2026-12-14,11188,87,Footwear,United Kingdom,Complete,42.74,1
+2026-06-02,11189,200,Footwear,United Kingdom,Complete,152.65,3
+2026-05-13,11190,193,Footwear,Switzerland,Complete,103.29,2
+2026-09-10,11191,261,Outerwear,France,Complete,52.28,4
+2026-10-11,11192,209,Footwear,Belgium,Complete,151.14,2
+2026-01-10,11193,138,Footwear,Spain,Returned,220.69,2
+2026-06-05,11194,291,Outerwear,Belgium,Complete,276.19,2
+2026-03-14,11195,192,Apparel,Spain,Returned,306.49,4
+2026-01-22,11196,1,Outerwear,Italy,Cancelled,312.04,1
+2026-01-31,11197,247,Accessories,Italy,Cancelled,143.34,3
+2026-11-20,11198,109,Accessories,Switzerland,Complete,245.67,1
+2026-06-03,11199,46,Outerwear,France,Complete,241.65,3
+2026-08-10,11200,108,Accessories,United Kingdom,Cancelled,109.49,4
+2026-05-20,11201,126,Accessories,United Kingdom,Complete,166.04,3
+2026-01-09,11202,355,Apparel,Switzerland,Returned,170.81,1
+2026-12-11,11203,89,Outerwear,Belgium,Complete,188.37,1
+2026-10-03,11204,16,Outerwear,France,Complete,312.03,4
+2026-11-04,11205,184,Outerwear,Germany,Cancelled,315.38,1
+2026-08-25,11206,190,Apparel,Belgium,Complete,98.13,1
+2026-05-24,11207,349,Accessories,Spain,Complete,267.64,3
+2026-04-24,11208,120,Outerwear,United Kingdom,Complete,115.02,2
+2026-01-04,11209,101,Outerwear,France,Complete,197.19,4
+2026-03-29,11210,283,Apparel,Germany,Complete,202.63,1
+2026-03-07,11211,133,Apparel,Italy,Complete,276.59,1
+2026-12-14,11212,273,Accessories,Belgium,Complete,302.3,1
+2026-06-15,11213,222,Outerwear,Italy,Complete,228.85,4
+2026-09-11,11214,186,Footwear,Spain,Complete,114.21,4
+2026-09-30,11215,230,Accessories,Switzerland,Complete,90.46,1
+2026-10-20,11216,414,Footwear,Spain,Cancelled,155.79,1
+2026-05-08,11217,101,Apparel,United Kingdom,Complete,52.91,1
+2026-01-15,11218,246,Outerwear,Switzerland,Returned,262.21,3
+2026-05-09,11219,127,Footwear,Belgium,Complete,308.26,1
+2026-06-20,11220,267,Apparel,France,Returned,211.58,1
+2026-11-17,11221,229,Footwear,France,Complete,296.26,4
+2026-06-10,11222,435,Footwear,Germany,Complete,296.95,4
+2026-01-29,11223,155,Outerwear,France,Complete,228.11,1
+2026-05-31,11224,436,Outerwear,Netherlands,Complete,210.93,4
+2026-04-30,11225,443,Footwear,Belgium,Complete,167.3,4
+2026-11-14,11226,318,Footwear,United Kingdom,Cancelled,302.21,1
+2026-08-21,11227,265,Accessories,Spain,Complete,64.27,1
+2026-10-31,11228,405,Apparel,Germany,Cancelled,180.04,3
+2026-08-04,11229,247,Outerwear,Germany,Complete,74.24,1
+2026-01-31,11230,66,Accessories,Netherlands,Returned,308.53,3
+2026-06-09,11231,299,Apparel,Germany,Complete,122.97,3
+2026-05-30,11232,189,Footwear,Germany,Complete,102.66,1
+2026-08-05,11233,177,Apparel,Spain,Cancelled,293.92,1
+2026-06-24,11234,97,Outerwear,Belgium,Returned,232.34,3
+2026-11-12,11235,154,Outerwear,United Kingdom,Complete,64.88,1
+2026-09-11,11236,113,Footwear,Spain,Cancelled,100.63,2
+2026-05-03,11237,247,Accessories,Netherlands,Complete,149.09,1
+2026-07-05,11238,6,Footwear,United Kingdom,Complete,193.09,2
+2026-05-29,11239,226,Apparel,United Kingdom,Complete,312.96,2
+2026-04-12,11240,146,Apparel,Spain,Complete,239.87,3
+2026-10-11,11241,126,Apparel,Spain,Complete,85.18,3
+2026-02-21,11242,11,Apparel,Netherlands,Cancelled,259.41,1
+2026-06-23,11243,108,Accessories,Belgium,Complete,140.35,3
+2026-12-05,11244,88,Outerwear,France,Complete,76.16,2
+2026-04-08,11245,99,Outerwear,United Kingdom,Complete,205.87,2
+2026-01-24,11246,391,Apparel,Italy,Complete,128.39,1
+2026-11-19,11247,408,Accessories,Germany,Returned,310.99,4
+2026-04-18,11248,373,Footwear,Belgium,Cancelled,210.24,2
+2026-09-18,11249,199,Accessories,Belgium,Returned,167.32,3
+2026-07-11,11250,270,Outerwear,Belgium,Complete,111.48,4
+2026-11-23,11251,405,Footwear,Spain,Complete,290.04,4
+2026-05-01,11252,203,Apparel,Italy,Complete,288.28,2
+2026-07-11,11253,131,Footwear,Germany,Complete,119.09,3
+2026-04-28,11254,299,Footwear,Belgium,Returned,212.02,4
+2026-08-19,11255,240,Outerwear,Netherlands,Complete,264.28,3
+2026-05-20,11256,196,Footwear,Germany,Complete,101.63,1
+2026-07-03,11257,43,Accessories,France,Complete,299.08,1
+2026-03-02,11258,37,Accessories,Switzerland,Returned,92.09,2
+2026-12-12,11259,169,Accessories,Italy,Cancelled,267.44,3
+2026-04-08,11260,362,Apparel,Italy,Complete,254.47,3
+2026-06-27,11261,401,Outerwear,Netherlands,Returned,250.97,1
+2026-08-30,11262,335,Apparel,Netherlands,Complete,99.67,2
+2026-08-31,11263,120,Outerwear,Belgium,Complete,260.7,3
+2026-04-07,11264,220,Outerwear,Spain,Complete,163.24,1
+2026-07-11,11265,72,Apparel,Italy,Cancelled,37.76,3
+2026-06-23,11266,116,Outerwear,Netherlands,Cancelled,249.5,3
+2026-06-16,11267,301,Footwear,Switzerland,Complete,78.8,3
+2026-10-18,11268,323,Outerwear,Netherlands,Complete,305.38,1
+2026-10-01,11269,198,Apparel,Belgium,Complete,128.72,4
+2026-11-24,11270,156,Footwear,Germany,Complete,227.34,2
+2026-01-17,11271,424,Outerwear,Switzerland,Complete,91.71,4
+2026-05-26,11272,106,Apparel,Italy,Cancelled,184.45,4
+2026-01-30,11273,189,Footwear,Germany,Complete,280.02,4
+2026-07-20,11274,81,Footwear,Germany,Returned,154.25,1
+2026-07-19,11275,444,Apparel,Germany,Complete,123.28,4
+2026-03-23,11276,310,Accessories,Spain,Returned,239.28,4
+2026-05-22,11277,104,Footwear,Germany,Complete,53.23,4
+2026-11-06,11278,414,Apparel,United Kingdom,Returned,285.58,4
+2026-08-25,11279,295,Footwear,France,Complete,219.2,4
+2026-06-27,11280,359,Accessories,Netherlands,Returned,269.68,2
+2026-08-01,11281,128,Apparel,Netherlands,Complete,144.63,2
+2026-10-19,11282,49,Outerwear,Switzerland,Complete,287.38,2
+2026-05-21,11283,322,Accessories,France,Cancelled,242.06,2
+2026-09-10,11284,211,Footwear,United Kingdom,Complete,250.29,3
+2026-07-29,11285,231,Apparel,Italy,Complete,179.23,4
+2026-01-14,11286,38,Outerwear,Netherlands,Complete,247.6,2
+2026-07-23,11287,20,Footwear,Italy,Complete,237.09,2
+2026-06-17,11288,344,Outerwear,Belgium,Complete,54.45,2
+2026-08-13,11289,72,Outerwear,Italy,Complete,83.62,1
+2026-11-07,11290,52,Apparel,Italy,Complete,187.38,4
+2026-03-28,11291,40,Footwear,Italy,Complete,160.59,2
+2026-04-21,11292,366,Footwear,Spain,Complete,233.57,1
+2026-07-19,11293,354,Accessories,Belgium,Complete,205.49,1
+2026-07-13,11294,393,Apparel,Spain,Complete,294.0,2
+2026-02-16,11295,9,Outerwear,Switzerland,Complete,131.08,2
+2026-12-15,11296,343,Footwear,Spain,Complete,262.12,2
+2026-03-27,11297,23,Outerwear,France,Complete,126.96,2
+2026-11-16,11298,107,Outerwear,Netherlands,Complete,101.24,1
+2026-07-02,11299,166,Apparel,Switzerland,Complete,221.39,1
+2026-07-19,11300,109,Outerwear,Spain,Complete,222.52,3
+2026-11-29,11301,320,Accessories,Switzerland,Complete,287.36,4
+2026-06-04,11302,393,Outerwear,France,Cancelled,187.81,2
+2026-05-09,11303,49,Accessories,Netherlands,Cancelled,298.5,2
+2026-06-20,11304,90,Accessories,Belgium,Complete,130.5,4
+2026-07-15,11305,262,Apparel,Switzerland,Complete,41.05,1
+2026-06-08,11306,122,Outerwear,Spain,Returned,57.63,2
+2026-07-11,11307,256,Accessories,Spain,Complete,142.09,1
+2026-05-02,11308,372,Outerwear,United Kingdom,Complete,114.27,1
+2026-09-24,11309,406,Outerwear,Italy,Complete,100.27,3
+2026-06-25,11310,125,Apparel,Switzerland,Cancelled,316.69,2
+2026-11-08,11311,447,Outerwear,United Kingdom,Complete,161.07,1
+2026-02-03,11312,446,Outerwear,France,Complete,49.85,2
+2026-04-15,11313,65,Footwear,Germany,Returned,191.42,2
+2026-05-01,11314,260,Footwear,Netherlands,Cancelled,168.12,2
+2026-04-12,11315,126,Outerwear,Germany,Returned,105.96,3
+2026-10-23,11316,230,Apparel,Italy,Complete,57.8,3
+2026-07-23,11317,194,Apparel,Belgium,Complete,155.47,4
+2026-03-21,11318,420,Outerwear,Switzerland,Complete,156.81,1
+2026-06-03,11319,305,Apparel,Germany,Complete,143.43,3
+2026-08-21,11320,146,Outerwear,Belgium,Complete,129.97,4
+2026-04-11,11321,80,Apparel,Switzerland,Complete,280.57,3
+2026-09-09,11322,208,Outerwear,Netherlands,Cancelled,141.35,4
+2026-06-07,11323,329,Footwear,Netherlands,Complete,317.85,1
+2026-07-17,11324,290,Apparel,Spain,Complete,307.77,3
+2026-09-18,11325,364,Outerwear,United Kingdom,Cancelled,51.45,4
+2026-08-06,11326,377,Apparel,Spain,Complete,44.83,3
+2026-11-20,11327,362,Footwear,Germany,Complete,207.55,2
+2026-05-11,11328,127,Apparel,Switzerland,Complete,254.73,4
+2026-07-23,11329,362,Footwear,Spain,Complete,82.26,4
+2026-05-10,11330,355,Accessories,Netherlands,Returned,122.77,4
+2026-02-15,11331,56,Accessories,Germany,Complete,248.39,4
+2026-06-07,11332,4,Apparel,Belgium,Complete,62.61,4
+2026-09-26,11333,214,Accessories,Netherlands,Complete,85.27,2
+2026-03-10,11334,102,Outerwear,Germany,Returned,305.32,4
+2026-10-18,11335,417,Apparel,Germany,Complete,51.81,2
+2026-04-09,11336,133,Outerwear,Belgium,Cancelled,295.2,1
+2026-11-22,11337,86,Footwear,Italy,Complete,142.65,3
+2026-02-02,11338,176,Footwear,Spain,Complete,173.28,1
+2026-01-05,11339,32,Accessories,Switzerland,Cancelled,201.0,1
+2026-02-19,11340,109,Footwear,Netherlands,Returned,183.22,3
+2026-09-06,11341,243,Accessories,Netherlands,Complete,140.67,3
+2026-06-11,11342,419,Apparel,United Kingdom,Cancelled,148.56,1
+2026-07-02,11343,448,Accessories,France,Complete,165.22,4
+2026-03-13,11344,14,Footwear,Italy,Cancelled,249.16,2
+2026-07-08,11345,232,Outerwear,Netherlands,Cancelled,88.56,3
+2026-01-09,11346,325,Accessories,Switzerland,Cancelled,127.77,4
+2026-04-30,11347,311,Outerwear,Netherlands,Cancelled,209.59,1
+2026-06-28,11348,220,Outerwear,France,Cancelled,144.68,2
+2026-03-15,11349,446,Footwear,Germany,Complete,262.09,3
+2026-12-11,11350,281,Outerwear,Germany,Complete,307.19,4
+2026-12-06,11351,277,Apparel,Spain,Complete,83.57,1
+2026-02-24,11352,223,Footwear,Germany,Complete,292.25,3
+2026-04-23,11353,369,Accessories,Belgium,Cancelled,70.08,2
+2026-10-01,11354,325,Outerwear,France,Cancelled,129.85,2
+2026-10-22,11355,393,Footwear,United Kingdom,Complete,294.4,4
+2026-12-01,11356,329,Outerwear,Spain,Complete,108.84,3
+2026-02-14,11357,58,Footwear,United Kingdom,Cancelled,203.78,2
+2026-03-01,11358,294,Accessories,Germany,Complete,306.91,1
+2026-06-09,11359,32,Apparel,Netherlands,Complete,126.1,3
+2026-12-14,11360,408,Apparel,Spain,Complete,147.66,4
+2026-06-11,11361,75,Accessories,Spain,Complete,228.79,2
+2026-11-04,11362,146,Apparel,Switzerland,Returned,126.24,1
+2026-05-21,11363,435,Outerwear,Spain,Complete,118.08,4
+2026-01-31,11364,415,Accessories,Germany,Cancelled,95.02,2
+2026-01-27,11365,444,Apparel,Belgium,Cancelled,146.67,2
+2026-01-12,11366,281,Outerwear,United Kingdom,Complete,228.2,3
+2026-07-20,11367,201,Footwear,Italy,Complete,233.47,2
+2026-10-08,11368,202,Footwear,Germany,Complete,249.4,1
+2026-06-05,11369,235,Apparel,Germany,Complete,233.35,3
+2026-03-16,11370,108,Apparel,Spain,Cancelled,220.6,3
+2026-10-22,11371,53,Apparel,Netherlands,Complete,228.64,2
+2026-01-29,11372,50,Accessories,Belgium,Complete,304.34,1
+2026-09-21,11373,333,Accessories,Netherlands,Complete,213.69,4
+2026-05-06,11374,18,Footwear,Spain,Complete,174.26,2
+2026-12-01,11375,382,Outerwear,France,Complete,281.5,4
+2026-05-21,11376,324,Outerwear,United Kingdom,Complete,69.2,1
+2026-03-04,11377,251,Apparel,Switzerland,Returned,198.3,4
+2026-05-21,11378,356,Footwear,Germany,Complete,172.99,4
+2026-06-02,11379,293,Apparel,France,Complete,53.1,2
+2026-07-27,11380,417,Footwear,Netherlands,Returned,267.98,4
+2026-02-02,11381,266,Footwear,Spain,Cancelled,290.82,2
+2026-11-03,11382,356,Apparel,Switzerland,Returned,162.46,3
+2026-03-04,11383,21,Apparel,Spain,Cancelled,80.94,3
+2026-01-18,11384,44,Footwear,Italy,Complete,310.39,2
+2026-08-05,11385,337,Footwear,Spain,Complete,48.16,3
+2026-12-04,11386,274,Outerwear,Germany,Returned,174.78,3
+2026-09-25,11387,181,Apparel,France,Cancelled,268.63,2
+2026-01-19,11388,97,Apparel,Italy,Complete,307.87,2
+2026-10-30,11389,184,Accessories,Germany,Cancelled,212.36,1
+2026-10-09,11390,131,Accessories,Netherlands,Cancelled,292.54,4
+2026-08-22,11391,43,Accessories,Netherlands,Cancelled,75.82,2
+2026-02-06,11392,323,Accessories,Spain,Cancelled,141.06,2
+2026-08-03,11393,421,Apparel,United Kingdom,Complete,143.0,2
+2026-02-09,11394,139,Footwear,France,Cancelled,191.29,1
+2026-06-18,11395,328,Footwear,United Kingdom,Complete,256.75,2
+2026-04-26,11396,141,Footwear,France,Complete,314.15,2
+2026-07-13,11397,54,Footwear,Germany,Returned,242.57,3
+2026-10-29,11398,421,Outerwear,France,Returned,134.44,3
+2026-10-10,11399,139,Footwear,Switzerland,Complete,125.63,4
+2026-04-03,11400,177,Outerwear,Belgium,Returned,71.36,1
+2026-09-20,11401,366,Apparel,Germany,Complete,142.96,3
+2026-01-28,11402,372,Accessories,Spain,Cancelled,208.48,4
+2026-04-04,11403,225,Accessories,Belgium,Returned,116.74,4
+2026-09-24,11404,368,Apparel,Italy,Cancelled,279.51,3
+2026-07-28,11405,395,Accessories,France,Cancelled,57.65,2
+2026-02-17,11406,85,Footwear,France,Cancelled,116.47,4
+2026-01-06,11407,218,Apparel,Belgium,Complete,181.78,1
+2026-07-27,11408,8,Apparel,Switzerland,Cancelled,156.12,3
+2026-05-06,11409,379,Footwear,Belgium,Complete,227.24,2
+2026-03-31,11410,39,Accessories,Germany,Returned,135.69,1
+2026-08-05,11411,254,Outerwear,Germany,Complete,311.37,3
+2026-12-14,11412,128,Footwear,Italy,Complete,172.69,3
+2026-04-20,11413,2,Outerwear,Spain,Complete,299.8,1
+2026-08-26,11414,317,Outerwear,Switzerland,Complete,36.68,4
+2026-06-18,11415,153,Accessories,France,Complete,134.67,2
+2026-07-25,11416,182,Footwear,France,Complete,175.23,1
+2026-09-28,11417,264,Apparel,Netherlands,Complete,295.24,1
+2026-03-21,11418,394,Accessories,Spain,Complete,147.68,3
+2026-07-06,11419,220,Apparel,Italy,Complete,316.97,4
+2026-03-24,11420,72,Accessories,Netherlands,Complete,137.38,2
+2026-02-26,11421,98,Accessories,Switzerland,Complete,147.45,3
+2026-01-17,11422,83,Apparel,Belgium,Cancelled,315.13,1
+2026-08-04,11423,251,Outerwear,Germany,Complete,249.06,4
+2026-09-14,11424,372,Outerwear,Germany,Complete,307.94,1
+2026-03-06,11425,80,Accessories,Switzerland,Cancelled,102.4,3
+2026-08-08,11426,306,Footwear,Netherlands,Complete,117.5,4
+2026-02-12,11427,390,Outerwear,Spain,Returned,78.46,2
+2026-05-08,11428,144,Footwear,Italy,Cancelled,105.5,4
+2026-04-12,11429,243,Footwear,Germany,Complete,317.88,2
+2026-04-28,11430,62,Apparel,Netherlands,Complete,113.05,2
+2026-03-16,11431,219,Footwear,Spain,Complete,281.34,4
+2026-07-28,11432,269,Accessories,Spain,Complete,130.81,4
+2026-02-01,11433,262,Outerwear,Switzerland,Complete,66.37,3
+2026-05-24,11434,180,Outerwear,Spain,Complete,290.11,2
+2026-01-21,11435,1,Footwear,United Kingdom,Complete,116.32,3
+2026-11-07,11436,52,Outerwear,Germany,Complete,305.27,3
+2026-06-21,11437,156,Footwear,France,Cancelled,38.89,2
+2026-06-19,11438,185,Accessories,United Kingdom,Complete,220.32,2
+2026-10-27,11439,197,Footwear,France,Complete,214.42,1
+2026-01-22,11440,301,Apparel,Spain,Cancelled,162.04,1
+2026-02-08,11441,280,Accessories,Italy,Cancelled,170.15,2
+2026-10-01,11442,370,Apparel,Switzerland,Complete,89.64,3
+2026-10-14,11443,178,Accessories,Belgium,Cancelled,239.44,4
+2026-02-04,11444,248,Outerwear,Switzerland,Complete,205.76,2
+2026-05-29,11445,24,Footwear,Spain,Cancelled,267.14,4
+2026-12-17,11446,273,Footwear,Germany,Complete,248.96,4
+2026-10-15,11447,400,Outerwear,Netherlands,Returned,112.38,2
+2026-01-02,11448,82,Apparel,Switzerland,Returned,164.8,3
+2026-06-05,11449,437,Apparel,Italy,Cancelled,111.53,1
+2026-03-29,11450,115,Footwear,Spain,Complete,46.14,2
+2026-05-23,11451,69,Accessories,Switzerland,Cancelled,314.31,2
+2026-10-01,11452,60,Footwear,United Kingdom,Cancelled,207.47,3
+2026-06-16,11453,43,Accessories,Germany,Complete,291.03,3
+2026-06-16,11454,30,Footwear,United Kingdom,Complete,243.19,3
+2026-04-01,11455,132,Footwear,France,Cancelled,247.54,4
+2026-12-01,11456,132,Apparel,Belgium,Complete,127.41,2
+2026-10-25,11457,323,Outerwear,Germany,Complete,101.04,4
+2026-07-08,11458,76,Outerwear,France,Complete,86.73,2
+2026-04-01,11459,97,Outerwear,Germany,Cancelled,115.38,3
+2026-03-25,11460,91,Outerwear,Spain,Complete,75.9,4
+2026-05-06,11461,233,Outerwear,France,Cancelled,185.13,1
+2026-11-05,11462,52,Outerwear,Netherlands,Complete,66.36,1
+2026-11-26,11463,23,Apparel,Spain,Complete,111.28,1
+2026-01-05,11464,406,Footwear,United Kingdom,Cancelled,59.22,2
+2026-09-03,11465,389,Outerwear,Germany,Complete,129.55,2
+2026-05-05,11466,29,Accessories,France,Complete,270.1,1
+2026-10-06,11467,152,Footwear,Netherlands,Complete,35.34,2
+2026-01-13,11468,117,Outerwear,Netherlands,Complete,135.69,3
+2026-04-26,11469,351,Outerwear,France,Complete,83.32,1
+2026-04-25,11470,53,Accessories,United Kingdom,Complete,210.47,1
+2026-07-04,11471,44,Footwear,Germany,Complete,157.16,3
+2026-11-04,11472,93,Outerwear,Germany,Cancelled,230.84,3
+2026-06-28,11473,449,Footwear,Italy,Complete,223.59,3
+2026-02-09,11474,404,Footwear,Germany,Cancelled,76.78,2
+2026-07-19,11475,229,Outerwear,France,Complete,199.69,3
+2026-03-16,11476,47,Accessories,Germany,Complete,253.75,3
+2026-06-13,11477,254,Outerwear,Belgium,Cancelled,312.26,3
+2026-03-12,11478,411,Apparel,Netherlands,Complete,191.56,4
+2026-09-30,11479,275,Apparel,Netherlands,Complete,200.57,4
+2026-09-27,11480,296,Apparel,France,Complete,138.09,2
+2026-01-09,11481,186,Outerwear,Germany,Complete,51.98,3
+2026-07-04,11482,435,Apparel,Italy,Complete,76.08,4
+2026-05-05,11483,108,Apparel,Switzerland,Cancelled,74.27,2
+2026-07-13,11484,376,Footwear,Netherlands,Complete,50.41,1
+2026-12-06,11485,298,Footwear,Belgium,Returned,283.09,1
+2026-03-17,11486,188,Apparel,France,Complete,56.96,4
+2026-03-18,11487,392,Apparel,Belgium,Cancelled,74.93,3
+2026-08-29,11488,211,Accessories,Belgium,Cancelled,233.15,3
+2026-02-26,11489,80,Footwear,Switzerland,Returned,249.07,2
+2026-01-06,11490,203,Outerwear,Belgium,Returned,237.75,3
+2026-10-20,11491,257,Accessories,Spain,Complete,300.46,3
+2026-02-17,11492,268,Outerwear,Germany,Cancelled,95.38,1
+2026-04-23,11493,201,Apparel,France,Cancelled,168.5,3
+2026-12-01,11494,329,Outerwear,Netherlands,Complete,50.58,3
+2026-11-28,11495,218,Apparel,Italy,Complete,64.75,3
+2026-11-05,11496,399,Accessories,Switzerland,Complete,115.43,1
+2026-02-03,11497,109,Footwear,Italy,Complete,192.23,1
+2026-05-04,11498,138,Footwear,Switzerland,Returned,316.15,4
+2026-01-24,11499,25,Accessories,France,Complete,37.42,3
+2026-05-25,11500,204,Apparel,United Kingdom,Complete,241.82,2
+2026-12-12,11501,50,Accessories,Netherlands,Cancelled,178.52,2
+2026-01-13,11502,301,Outerwear,Belgium,Returned,282.61,1
+2026-05-29,11503,83,Apparel,Belgium,Complete,287.28,1
+2026-04-29,11504,111,Apparel,Germany,Returned,182.15,3
+2026-08-18,11505,403,Apparel,United Kingdom,Complete,137.69,4
+2026-01-21,11506,365,Outerwear,Spain,Complete,319.15,1
+2026-03-20,11507,291,Outerwear,France,Complete,75.65,3
+2026-10-08,11508,445,Footwear,Belgium,Complete,164.62,2
+2026-06-01,11509,83,Footwear,Italy,Returned,138.55,1
+2026-02-06,11510,92,Outerwear,Italy,Complete,313.87,4
+2026-11-29,11511,72,Footwear,Belgium,Complete,138.59,3
+2026-07-25,11512,210,Apparel,Belgium,Complete,181.06,3
+2026-07-11,11513,43,Outerwear,Belgium,Complete,285.06,1
+2026-11-14,11514,330,Footwear,Spain,Cancelled,269.05,1
+2026-03-21,11515,437,Footwear,Italy,Complete,80.09,4
+2026-02-07,11516,115,Outerwear,Belgium,Cancelled,61.65,4
+2026-08-28,11517,329,Outerwear,France,Complete,86.38,1
+2026-07-23,11518,394,Outerwear,Spain,Complete,128.69,3
+2026-06-25,11519,310,Outerwear,Spain,Cancelled,246.27,1
+2026-05-23,11520,233,Footwear,Germany,Complete,76.47,2
+2026-06-13,11521,291,Footwear,Netherlands,Complete,301.89,3
+2026-08-09,11522,243,Apparel,Switzerland,Complete,282.39,4
+2026-05-19,11523,130,Apparel,France,Complete,54.74,4
+2026-02-11,11524,153,Outerwear,Netherlands,Returned,96.02,3
+2026-04-05,11525,426,Footwear,France,Complete,132.48,3
+2026-03-26,11526,102,Accessories,Netherlands,Complete,170.52,2
+2026-08-12,11527,182,Outerwear,Switzerland,Returned,258.18,2
+2026-02-09,11528,371,Apparel,United Kingdom,Cancelled,316.11,3
+2026-01-08,11529,78,Outerwear,Germany,Complete,281.33,1
+2026-12-12,11530,209,Accessories,Switzerland,Complete,303.85,2
+2026-11-21,11531,231,Footwear,Switzerland,Complete,247.53,2
+2026-08-04,11532,357,Apparel,Netherlands,Complete,134.2,2
+2026-12-14,11533,296,Footwear,United Kingdom,Complete,39.61,3
+2026-09-15,11534,420,Footwear,Belgium,Cancelled,319.73,4
+2026-07-30,11535,181,Accessories,Netherlands,Returned,312.61,3
+2026-02-28,11536,91,Outerwear,Netherlands,Complete,85.42,2
+2026-10-05,11537,224,Outerwear,Italy,Cancelled,231.24,4
+2026-11-21,11538,146,Footwear,France,Complete,60.55,1
+2026-11-12,11539,211,Footwear,Belgium,Cancelled,249.24,1
+2026-11-21,11540,228,Footwear,Italy,Complete,95.38,4
+2026-10-10,11541,196,Footwear,Spain,Complete,305.91,3
+2026-08-26,11542,212,Outerwear,Switzerland,Complete,257.93,3
+2026-05-18,11543,338,Accessories,Italy,Complete,226.89,1
+2026-08-01,11544,17,Footwear,Switzerland,Complete,260.3,3
+2026-06-21,11545,88,Outerwear,Spain,Returned,312.44,2
+2026-11-12,11546,330,Outerwear,Switzerland,Returned,157.29,4
+2026-03-30,11547,207,Accessories,Germany,Complete,100.83,2
+2026-09-16,11548,61,Outerwear,Italy,Returned,80.33,3
+2026-04-15,11549,48,Footwear,Switzerland,Complete,38.29,2
+2026-01-15,11550,317,Footwear,Netherlands,Complete,246.57,2
+2026-08-21,11551,325,Accessories,Germany,Complete,220.97,2
+2026-06-02,11552,100,Apparel,Netherlands,Complete,222.89,3
+2026-02-12,11553,74,Footwear,France,Complete,165.85,1
+2026-02-24,11554,73,Accessories,Italy,Complete,61.44,4
+2026-07-05,11555,430,Apparel,Netherlands,Complete,174.95,1
+2026-07-31,11556,38,Outerwear,France,Complete,230.89,4
+2026-06-10,11557,325,Outerwear,Germany,Complete,120.15,2
+2026-12-04,11558,291,Footwear,France,Complete,318.22,4
+2026-11-11,11559,308,Footwear,Germany,Returned,246.38,1
+2026-04-09,11560,311,Footwear,Switzerland,Returned,180.85,2
+2026-04-21,11561,444,Accessories,France,Complete,43.41,2
+2026-04-23,11562,43,Apparel,Italy,Complete,172.25,1
+2026-06-28,11563,363,Accessories,Belgium,Cancelled,265.57,4
+2026-09-20,11564,205,Apparel,Italy,Complete,91.39,3
+2026-07-21,11565,53,Accessories,Germany,Complete,306.82,4
+2026-08-10,11566,229,Outerwear,Italy,Complete,212.53,4
+2026-08-08,11567,103,Accessories,United Kingdom,Cancelled,268.51,4
+2026-03-27,11568,18,Accessories,Netherlands,Complete,207.11,3
+2026-07-23,11569,16,Footwear,Germany,Complete,157.38,2
+2026-07-03,11570,126,Footwear,Spain,Cancelled,140.92,2
+2026-06-10,11571,63,Footwear,United Kingdom,Cancelled,38.11,3
+2026-04-20,11572,239,Accessories,Spain,Returned,53.88,3
+2026-11-05,11573,109,Apparel,France,Returned,114.24,1
+2026-10-21,11574,331,Outerwear,Netherlands,Complete,266.82,2
+2026-04-11,11575,26,Outerwear,Belgium,Complete,317.22,4
+2026-03-03,11576,64,Outerwear,Germany,Returned,128.16,4
+2026-05-02,11577,296,Footwear,Italy,Complete,218.44,1
+2026-08-25,11578,146,Apparel,Netherlands,Complete,290.31,1
+2026-06-22,11579,331,Footwear,France,Complete,62.11,4
+2026-06-04,11580,141,Accessories,United Kingdom,Complete,57.73,3
+2026-09-10,11581,314,Footwear,Netherlands,Complete,233.49,4
+2026-09-10,11582,435,Footwear,United Kingdom,Returned,64.28,2
+2026-01-25,11583,423,Footwear,Germany,Complete,318.16,4
+2026-04-26,11584,88,Footwear,Spain,Cancelled,292.15,3
+2026-10-03,11585,3,Footwear,Italy,Complete,66.58,3
+2026-02-08,11586,136,Accessories,Netherlands,Complete,234.12,2
+2026-10-26,11587,236,Footwear,Germany,Complete,280.64,4
+2026-11-23,11588,229,Footwear,Spain,Returned,171.21,4
+2026-05-24,11589,165,Outerwear,Spain,Complete,110.19,3
+2026-02-12,11590,181,Apparel,Spain,Cancelled,57.23,4
+2026-01-31,11591,109,Footwear,Spain,Complete,268.28,2
+2026-09-07,11592,54,Accessories,Spain,Returned,252.06,3
+2026-06-09,11593,363,Outerwear,Germany,Returned,65.11,2
+2026-04-23,11594,187,Outerwear,Belgium,Returned,181.34,4
+2026-04-07,11595,36,Accessories,Netherlands,Complete,230.59,1
+2026-03-17,11596,237,Footwear,France,Complete,39.73,4
+2026-04-06,11597,137,Footwear,Belgium,Cancelled,186.3,3
+2026-05-16,11598,61,Footwear,United Kingdom,Complete,95.44,4
+2026-09-15,11599,221,Accessories,Switzerland,Complete,112.69,1
+2026-01-26,11600,333,Outerwear,Netherlands,Complete,118.79,4
+2026-04-01,11601,305,Accessories,Belgium,Returned,158.57,1
+2026-11-27,11602,128,Footwear,Spain,Complete,50.14,1
+2026-10-22,11603,137,Apparel,France,Returned,63.79,2
+2026-11-14,11604,359,Outerwear,Netherlands,Complete,63.87,3
+2026-09-11,11605,106,Apparel,Spain,Complete,216.52,3
+2026-01-02,11606,49,Apparel,Belgium,Cancelled,122.02,2
+2026-03-29,11607,162,Footwear,Germany,Complete,129.66,4
+2026-03-14,11608,7,Outerwear,Netherlands,Complete,40.94,3
+2026-02-09,11609,88,Footwear,United Kingdom,Complete,201.2,4
+2026-05-07,11610,242,Footwear,Switzerland,Complete,196.67,3
+2026-04-27,11611,269,Apparel,Germany,Complete,63.5,3
+2026-08-20,11612,252,Accessories,Italy,Cancelled,173.65,3
+2026-08-23,11613,7,Accessories,Italy,Cancelled,130.12,4
+2026-02-27,11614,139,Footwear,Germany,Complete,279.04,2
+2026-07-02,11615,255,Footwear,Spain,Returned,246.19,4
+2026-07-04,11616,106,Footwear,Spain,Complete,217.04,3
+2026-11-17,11617,348,Outerwear,Germany,Complete,294.44,3
+2026-06-19,11618,201,Outerwear,Italy,Complete,89.31,3
+2026-11-10,11619,63,Outerwear,Belgium,Returned,310.92,3
+2026-05-28,11620,57,Footwear,Belgium,Cancelled,76.93,2
+2026-09-25,11621,149,Apparel,Italy,Complete,117.15,3
+2026-01-08,11622,233,Footwear,Spain,Complete,270.26,1
+2026-01-28,11623,251,Accessories,Switzerland,Complete,135.39,1
+2026-01-26,11624,129,Apparel,United Kingdom,Complete,258.8,2
+2026-02-14,11625,366,Accessories,Germany,Cancelled,91.07,1
+2026-05-29,11626,113,Footwear,Belgium,Complete,105.89,4
+2026-08-05,11627,205,Footwear,Italy,Complete,205.16,2
+2026-10-16,11628,224,Accessories,Germany,Cancelled,253.78,3
+2026-03-11,11629,214,Apparel,Italy,Complete,59.4,4
+2026-10-07,11630,94,Outerwear,Netherlands,Complete,74.5,4
+2026-06-10,11631,258,Accessories,Belgium,Complete,156.89,4
+2026-07-30,11632,237,Footwear,Switzerland,Complete,60.2,2
+2026-11-11,11633,155,Apparel,United Kingdom,Complete,211.95,3
+2026-01-28,11634,387,Outerwear,Germany,Complete,225.97,4
+2026-09-23,11635,236,Footwear,France,Complete,112.0,1
+2026-06-20,11636,305,Footwear,Italy,Returned,172.22,3
+2026-02-01,11637,63,Footwear,Spain,Returned,76.08,4
+2026-03-11,11638,115,Apparel,Italy,Cancelled,123.6,1
+2026-09-06,11639,320,Apparel,France,Complete,35.01,1
+2026-09-24,11640,50,Apparel,Spain,Complete,170.02,4
+2026-07-20,11641,29,Footwear,Italy,Complete,172.86,2
+2026-05-01,11642,431,Accessories,Belgium,Cancelled,210.89,4
+2026-03-16,11643,326,Footwear,Germany,Complete,268.29,2
+2026-03-29,11644,262,Apparel,Belgium,Complete,117.66,1
+2026-10-29,11645,253,Accessories,Italy,Complete,144.96,1
+2026-08-26,11646,214,Outerwear,Germany,Complete,115.78,1
+2026-10-16,11647,200,Footwear,Italy,Complete,218.86,4
+2026-01-22,11648,182,Apparel,Belgium,Cancelled,165.63,1
+2026-03-23,11649,184,Apparel,United Kingdom,Cancelled,184.64,1
+2026-03-31,11650,336,Apparel,United Kingdom,Cancelled,239.97,3
+2026-08-24,11651,367,Apparel,Italy,Cancelled,121.34,4
+2026-02-04,11652,430,Outerwear,Netherlands,Complete,207.66,2
+2026-10-22,11653,363,Accessories,Germany,Cancelled,127.36,3
+2026-10-27,11654,317,Outerwear,France,Complete,43.41,2
+2026-04-29,11655,50,Footwear,Belgium,Cancelled,170.78,2
+2026-05-02,11656,54,Apparel,Netherlands,Complete,297.88,1
+2026-11-10,11657,129,Footwear,Switzerland,Cancelled,55.77,3
+2026-11-07,11658,324,Footwear,Germany,Complete,65.68,4
+2026-07-13,11659,69,Apparel,Spain,Complete,174.96,3
+2026-04-26,11660,104,Apparel,Netherlands,Returned,265.47,2
+2026-02-14,11661,299,Footwear,France,Complete,44.47,2
+2026-01-03,11662,185,Outerwear,France,Complete,87.81,4
+2026-04-08,11663,427,Apparel,Belgium,Returned,135.35,2
+2026-02-04,11664,225,Outerwear,Netherlands,Complete,197.21,2
+2026-09-22,11665,153,Footwear,France,Complete,100.71,3
+2026-01-12,11666,115,Accessories,Italy,Complete,235.43,1
+2026-03-22,11667,148,Footwear,Spain,Returned,300.57,3
+2026-07-24,11668,317,Footwear,France,Returned,169.23,3
+2026-12-01,11669,16,Footwear,United Kingdom,Complete,109.35,3
+2026-01-31,11670,72,Apparel,United Kingdom,Cancelled,295.01,1
+2026-05-01,11671,253,Footwear,Switzerland,Complete,314.6,4
+2026-11-03,11672,379,Footwear,Belgium,Complete,112.09,1
+2026-02-23,11673,19,Outerwear,Spain,Cancelled,134.82,4
+2026-06-05,11674,401,Apparel,Switzerland,Complete,42.51,2
+2026-10-01,11675,312,Outerwear,Switzerland,Returned,172.42,4
+2026-07-13,11676,357,Apparel,Netherlands,Cancelled,156.65,2
+2026-03-01,11677,225,Footwear,United Kingdom,Complete,90.19,4
+2026-01-30,11678,122,Apparel,France,Returned,37.86,4
+2026-10-02,11679,291,Footwear,Switzerland,Cancelled,106.23,1
+2026-02-09,11680,30,Apparel,Belgium,Complete,115.54,3
+2026-06-29,11681,309,Apparel,Italy,Complete,207.75,4
+2026-12-03,11682,63,Footwear,France,Complete,302.44,2
+2026-09-11,11683,362,Accessories,Spain,Complete,238.24,3
+2026-10-10,11684,150,Apparel,Italy,Complete,233.86,1
+2026-01-28,11685,178,Outerwear,Belgium,Complete,57.36,2
+2026-09-24,11686,119,Accessories,Spain,Complete,141.13,2
+2026-01-19,11687,121,Outerwear,Belgium,Complete,41.07,1
+2026-05-19,11688,143,Outerwear,Italy,Complete,52.02,4
+2026-09-11,11689,10,Outerwear,Netherlands,Complete,47.66,2
+2026-07-14,11690,95,Outerwear,Switzerland,Cancelled,121.97,3
+2026-01-14,11691,312,Accessories,Italy,Returned,96.72,1
+2026-06-24,11692,372,Outerwear,Netherlands,Cancelled,299.64,1
+2026-02-25,11693,284,Outerwear,Italy,Returned,167.1,3
+2026-03-25,11694,196,Outerwear,Spain,Complete,293.7,3
+2026-12-16,11695,141,Footwear,Spain,Returned,119.31,4
+2026-01-20,11696,316,Accessories,United Kingdom,Complete,222.88,1
+2026-03-05,11697,158,Accessories,Italy,Complete,161.49,1
+2026-08-14,11698,5,Outerwear,Switzerland,Complete,171.86,2
+2026-07-29,11699,30,Footwear,Italy,Returned,192.16,1
+2026-08-14,11700,93,Accessories,Italy,Complete,282.68,2
+2026-04-27,11701,323,Apparel,Germany,Returned,221.95,2
+2026-02-28,11702,336,Footwear,Germany,Cancelled,179.41,4
+2026-10-24,11703,163,Footwear,Spain,Complete,306.24,3
+2026-05-12,11704,9,Accessories,Switzerland,Returned,101.89,1
+2026-02-09,11705,260,Outerwear,France,Returned,57.07,2
+2026-06-16,11706,293,Accessories,Netherlands,Complete,217.94,3
+2026-03-15,11707,13,Accessories,United Kingdom,Complete,312.9,3
+2026-08-29,11708,151,Footwear,Germany,Complete,47.71,2
+2026-10-30,11709,14,Footwear,Spain,Complete,180.58,3
+2026-04-21,11710,194,Footwear,Germany,Complete,252.34,1
+2026-02-09,11711,115,Outerwear,France,Returned,262.49,4
+2026-12-04,11712,269,Outerwear,United Kingdom,Complete,90.58,3
+2026-05-05,11713,169,Apparel,United Kingdom,Complete,164.91,1
+2026-05-04,11714,228,Outerwear,United Kingdom,Complete,135.32,1
+2026-07-05,11715,335,Outerwear,Spain,Complete,259.1,2
+2026-10-19,11716,424,Apparel,Spain,Complete,227.12,2
+2026-11-07,11717,134,Accessories,United Kingdom,Complete,68.62,4
+2026-08-04,11718,259,Apparel,Belgium,Cancelled,286.21,2
+2026-04-03,11719,449,Outerwear,Switzerland,Complete,69.42,3
+2026-10-11,11720,365,Outerwear,France,Complete,282.8,4
+2026-01-13,11721,354,Apparel,France,Complete,181.75,4
+2026-08-05,11722,182,Apparel,Netherlands,Cancelled,193.73,3
+2026-03-02,11723,173,Accessories,France,Cancelled,47.89,3
+2026-08-18,11724,210,Outerwear,Netherlands,Complete,250.93,2
+2026-04-04,11725,371,Footwear,Germany,Complete,204.16,3
+2026-12-12,11726,333,Outerwear,Netherlands,Complete,160.0,3
+2026-02-19,11727,119,Accessories,Belgium,Complete,48.76,4
+2026-05-27,11728,166,Outerwear,United Kingdom,Complete,306.75,1
+2026-04-18,11729,221,Accessories,United Kingdom,Complete,133.99,2
+2026-03-02,11730,148,Accessories,Belgium,Complete,98.74,2
+2026-05-28,11731,133,Footwear,Spain,Cancelled,114.41,1
+2026-04-16,11732,283,Apparel,Switzerland,Returned,292.22,2
+2026-01-04,11733,251,Footwear,United Kingdom,Complete,115.32,4
+2026-08-16,11734,267,Apparel,Belgium,Complete,296.63,1
+2026-08-16,11735,222,Outerwear,Italy,Complete,281.38,3
+2026-12-09,11736,60,Accessories,France,Cancelled,261.1,1
+2026-06-17,11737,81,Accessories,Italy,Complete,214.73,1
+2026-06-11,11738,20,Outerwear,France,Cancelled,261.35,3
+2026-04-08,11739,431,Footwear,Switzerland,Complete,74.01,4
+2026-04-23,11740,345,Apparel,Italy,Complete,78.16,2
+2026-09-12,11741,145,Apparel,Spain,Cancelled,284.62,2
+2026-01-02,11742,223,Footwear,Belgium,Returned,209.2,2
+2026-01-20,11743,215,Accessories,Netherlands,Cancelled,201.41,3
+2026-09-05,11744,272,Apparel,Italy,Complete,284.39,4
+2026-09-08,11745,408,Outerwear,United Kingdom,Returned,172.07,1
+2026-04-23,11746,58,Accessories,Netherlands,Complete,127.74,4
+2026-03-01,11747,91,Outerwear,United Kingdom,Cancelled,67.36,4
+2026-03-07,11748,397,Outerwear,Belgium,Returned,152.42,2
+2026-01-15,11749,149,Accessories,Spain,Complete,52.33,3
+2026-05-14,11750,346,Accessories,Netherlands,Complete,265.57,4
+2026-07-24,11751,134,Footwear,Italy,Complete,242.53,3
+2026-11-22,11752,420,Footwear,Italy,Complete,151.8,2
+2026-10-02,11753,106,Footwear,United Kingdom,Complete,207.41,1
+2026-01-11,11754,411,Outerwear,France,Cancelled,129.99,3
+2026-10-11,11755,33,Footwear,Spain,Complete,187.61,2
+2026-10-02,11756,203,Apparel,Italy,Complete,294.54,3
+2026-07-31,11757,111,Apparel,Switzerland,Complete,275.96,1
+2026-09-14,11758,204,Outerwear,Switzerland,Complete,115.68,1
+2026-04-28,11759,324,Apparel,Switzerland,Complete,248.73,4
+2026-12-02,11760,206,Apparel,Italy,Complete,56.81,4
+2026-01-11,11761,8,Apparel,France,Cancelled,202.64,4
+2026-04-10,11762,426,Accessories,United Kingdom,Complete,181.02,1
+2026-06-04,11763,141,Outerwear,Spain,Complete,110.32,4
+2026-07-12,11764,150,Outerwear,France,Complete,310.56,3
+2026-09-05,11765,146,Apparel,Netherlands,Complete,318.05,4
+2026-07-10,11766,391,Footwear,Belgium,Complete,199.7,1
+2026-07-23,11767,395,Apparel,Belgium,Complete,170.89,1
+2026-11-26,11768,160,Accessories,Germany,Cancelled,313.11,1
+2026-10-15,11769,87,Apparel,Belgium,Returned,106.24,2
+2026-07-26,11770,316,Outerwear,Spain,Complete,253.71,3
+2026-07-30,11771,160,Accessories,Germany,Complete,126.61,4
+2026-01-03,11772,138,Apparel,Belgium,Returned,177.45,2
+2026-06-14,11773,237,Outerwear,France,Complete,156.33,1
+2026-07-12,11774,66,Footwear,Germany,Returned,248.22,2
+2026-04-12,11775,225,Footwear,Switzerland,Complete,176.13,4
+2026-03-13,11776,384,Outerwear,Netherlands,Complete,119.57,4
+2026-05-31,11777,369,Accessories,United Kingdom,Returned,288.52,2
+2026-03-14,11778,149,Apparel,United Kingdom,Returned,207.29,4
+2026-08-25,11779,108,Accessories,Germany,Complete,184.45,4
+2026-01-06,11780,163,Outerwear,Germany,Complete,169.09,1
+2026-06-09,11781,360,Apparel,Spain,Cancelled,61.75,4
+2026-06-19,11782,49,Footwear,Belgium,Returned,79.59,3
+2026-11-22,11783,287,Apparel,United Kingdom,Cancelled,39.03,2
+2026-05-21,11784,146,Outerwear,Italy,Complete,212.98,4
+2026-05-11,11785,288,Apparel,France,Returned,78.44,2
+2026-05-24,11786,92,Accessories,France,Complete,262.11,4
+2026-06-19,11787,295,Accessories,Belgium,Complete,82.91,2
+2026-04-21,11788,47,Apparel,Germany,Complete,170.51,1
+2026-06-15,11789,40,Footwear,Germany,Returned,265.06,4
+2026-12-07,11790,242,Accessories,Italy,Returned,251.6,2
+2026-10-14,11791,202,Outerwear,Netherlands,Cancelled,170.23,3
+2026-09-25,11792,163,Footwear,Spain,Complete,304.46,3
+2026-03-15,11793,431,Outerwear,Belgium,Complete,233.1,3
+2026-12-17,11794,62,Outerwear,United Kingdom,Complete,42.21,3
+2026-08-27,11795,395,Accessories,Netherlands,Complete,210.84,2
+2026-07-15,11796,192,Apparel,Switzerland,Complete,160.99,2
+2026-01-03,11797,301,Accessories,United Kingdom,Complete,294.65,3
+2026-09-15,11798,7,Accessories,Switzerland,Cancelled,113.36,4
+2026-07-23,11799,23,Accessories,Italy,Cancelled,51.31,1
+2026-08-30,11800,312,Outerwear,Belgium,Complete,169.93,1
+2026-01-20,11801,190,Footwear,Germany,Cancelled,244.82,2
+2026-02-12,11802,215,Footwear,Switzerland,Complete,216.68,1
+2026-06-10,11803,50,Accessories,Spain,Cancelled,209.99,1
+2026-06-20,11804,429,Accessories,Germany,Returned,240.81,3
+2026-09-22,11805,8,Outerwear,Netherlands,Cancelled,225.85,1
+2026-04-09,11806,423,Apparel,Italy,Complete,84.19,1
+2026-05-22,11807,312,Apparel,Netherlands,Complete,216.06,1
+2026-06-09,11808,141,Accessories,France,Complete,167.88,1
+2026-10-17,11809,238,Footwear,France,Complete,87.01,1
+2026-04-06,11810,163,Footwear,Germany,Complete,96.99,3
+2026-08-24,11811,42,Apparel,Italy,Cancelled,218.06,2
+2026-03-09,11812,159,Footwear,Netherlands,Cancelled,116.82,3
+2026-03-13,11813,290,Accessories,Netherlands,Complete,273.05,3
+2026-04-13,11814,91,Accessories,Italy,Cancelled,160.29,1
+2026-09-08,11815,182,Accessories,United Kingdom,Cancelled,184.07,2
+2026-01-19,11816,428,Outerwear,Germany,Returned,197.08,4
+2026-06-27,11817,331,Accessories,Spain,Complete,234.4,3
+2026-02-16,11818,263,Apparel,Italy,Complete,168.29,1
+2026-03-01,11819,265,Apparel,Belgium,Complete,168.17,3
+2026-07-10,11820,289,Outerwear,Switzerland,Complete,234.87,3
+2026-01-05,11821,82,Outerwear,Belgium,Complete,130.95,1
+2026-04-06,11822,184,Accessories,Germany,Complete,190.83,1
+2026-08-13,11823,415,Outerwear,Netherlands,Cancelled,148.81,2
+2026-05-10,11824,371,Accessories,United Kingdom,Complete,228.39,3
+2026-01-21,11825,450,Apparel,France,Complete,156.38,3
+2026-10-23,11826,206,Footwear,Germany,Returned,82.42,3
+2026-11-02,11827,358,Apparel,Germany,Complete,224.07,1
+2026-02-16,11828,159,Apparel,United Kingdom,Complete,147.86,4
+2026-01-01,11829,338,Apparel,Spain,Complete,120.87,1
+2026-04-05,11830,121,Apparel,Netherlands,Complete,241.38,2
+2026-12-17,11831,285,Accessories,Switzerland,Complete,80.41,1
+2026-08-30,11832,282,Outerwear,Spain,Complete,225.5,4
+2026-05-05,11833,391,Footwear,Netherlands,Complete,125.73,2
+2026-07-24,11834,396,Accessories,Italy,Cancelled,243.16,4
+2026-11-02,11835,202,Footwear,United Kingdom,Complete,225.91,1
+2026-04-24,11836,312,Apparel,Spain,Complete,138.25,1
+2026-11-09,11837,307,Outerwear,France,Cancelled,100.57,4
+2026-04-07,11838,23,Apparel,Italy,Complete,61.46,4
+2026-12-01,11839,93,Outerwear,Germany,Complete,123.66,4
+2026-01-18,11840,134,Outerwear,Germany,Complete,148.49,1
+2026-08-27,11841,413,Footwear,United Kingdom,Cancelled,243.81,4
+2026-01-07,11842,83,Accessories,Germany,Returned,179.49,4
+2026-01-06,11843,249,Outerwear,Netherlands,Complete,121.34,3
+2026-11-21,11844,60,Outerwear,United Kingdom,Complete,237.93,3
+2026-02-27,11845,403,Apparel,Netherlands,Returned,251.49,1
+2026-03-18,11846,4,Accessories,Italy,Complete,181.75,4
+2026-08-11,11847,25,Outerwear,Italy,Complete,69.64,4
+2026-08-24,11848,188,Footwear,United Kingdom,Complete,156.33,3
+2026-01-13,11849,278,Accessories,Germany,Complete,136.71,1
+2026-08-17,11850,167,Accessories,Switzerland,Returned,66.83,1
+2026-09-30,11851,379,Outerwear,Spain,Complete,58.95,1
+2026-03-06,11852,373,Apparel,Belgium,Complete,289.42,3
+2026-08-23,11853,353,Apparel,Belgium,Complete,56.81,3
+2026-01-20,11854,76,Footwear,Netherlands,Returned,314.38,1
+2026-06-22,11855,327,Accessories,Netherlands,Complete,41.38,3
+2026-12-01,11856,381,Footwear,Netherlands,Complete,261.19,3
+2026-06-05,11857,316,Apparel,Switzerland,Complete,198.4,2
+2026-08-12,11858,141,Apparel,Italy,Returned,226.36,4
+2026-04-03,11859,348,Accessories,Italy,Complete,151.05,1
+2026-08-01,11860,337,Apparel,Italy,Complete,166.8,3
+2026-02-19,11861,114,Apparel,Switzerland,Cancelled,127.51,1
+2026-11-10,11862,148,Outerwear,Netherlands,Cancelled,204.64,4
+2026-09-01,11863,286,Footwear,United Kingdom,Complete,126.1,4
+2026-03-19,11864,237,Outerwear,Spain,Returned,233.85,4
+2026-05-11,11865,207,Footwear,France,Cancelled,173.66,3
+2026-02-12,11866,107,Accessories,Italy,Complete,248.99,4
+2026-12-12,11867,240,Footwear,Germany,Returned,201.71,3
+2026-10-17,11868,221,Outerwear,Switzerland,Complete,193.59,4
+2026-05-01,11869,193,Apparel,Netherlands,Returned,305.41,1
+2026-02-19,11870,203,Apparel,Spain,Complete,197.66,2
+2026-03-23,11871,393,Outerwear,Netherlands,Complete,249.12,4
+2026-11-03,11872,143,Accessories,United Kingdom,Cancelled,65.11,3
+2026-09-15,11873,275,Outerwear,Spain,Complete,176.03,4
+2026-05-27,11874,423,Outerwear,Germany,Complete,149.02,1
+2026-09-30,11875,425,Accessories,Belgium,Cancelled,84.1,1
+2026-07-16,11876,298,Outerwear,Netherlands,Complete,88.83,1
+2026-11-13,11877,115,Apparel,France,Returned,197.62,4
+2026-01-12,11878,167,Apparel,Germany,Returned,213.27,1
+2026-07-09,11879,12,Outerwear,Spain,Complete,165.46,2
+2026-03-31,11880,242,Apparel,United Kingdom,Complete,118.5,1
+2026-04-16,11881,296,Outerwear,Belgium,Complete,229.85,4
+2026-05-04,11882,408,Apparel,Belgium,Returned,217.79,3
+2026-03-23,11883,126,Outerwear,France,Complete,248.35,4
+2026-09-24,11884,241,Outerwear,France,Complete,307.91,1
+2026-11-07,11885,332,Footwear,Belgium,Complete,270.91,1
+2026-05-30,11886,416,Outerwear,Switzerland,Complete,148.84,4
+2026-08-08,11887,404,Footwear,France,Complete,276.42,1
+2026-03-28,11888,188,Outerwear,United Kingdom,Complete,295.2,4
+2026-04-18,11889,136,Footwear,United Kingdom,Cancelled,232.71,4
+2026-09-09,11890,386,Apparel,Italy,Complete,119.16,4
+2026-06-19,11891,404,Outerwear,Italy,Returned,113.46,1
+2026-03-13,11892,76,Accessories,Switzerland,Complete,285.85,3
+2026-05-30,11893,158,Apparel,Italy,Complete,238.23,3
+2026-03-21,11894,381,Apparel,Germany,Returned,118.31,4
+2026-05-12,11895,327,Apparel,Switzerland,Complete,201.22,2
+2026-10-27,11896,7,Accessories,United Kingdom,Cancelled,179.95,4
+2026-09-02,11897,317,Apparel,United Kingdom,Cancelled,79.42,3
+2026-09-25,11898,192,Outerwear,Belgium,Cancelled,83.2,4
+2026-03-31,11899,248,Outerwear,Switzerland,Cancelled,304.88,3
+2026-04-26,11900,159,Apparel,Spain,Complete,114.32,1
+2026-11-29,11901,101,Accessories,Belgium,Complete,197.28,1
+2026-09-26,11902,117,Apparel,United Kingdom,Cancelled,44.36,1
+2026-06-18,11903,260,Footwear,Italy,Returned,309.07,1
+2026-01-29,11904,229,Apparel,Spain,Complete,262.22,2
+2026-11-30,11905,440,Apparel,Spain,Cancelled,239.45,2
+2026-01-21,11906,312,Accessories,Italy,Complete,246.79,1
+2026-03-09,11907,268,Accessories,Switzerland,Complete,99.86,4
+2026-08-26,11908,51,Footwear,United Kingdom,Cancelled,55.82,4
+2026-03-01,11909,227,Footwear,Belgium,Complete,63.46,2
+2026-11-03,11910,250,Accessories,Switzerland,Returned,157.48,1
+2026-08-15,11911,399,Apparel,Belgium,Complete,106.75,4
+2026-11-04,11912,139,Outerwear,Germany,Complete,179.58,3
+2026-11-27,11913,154,Accessories,Spain,Complete,113.46,3
+2026-11-17,11914,226,Footwear,Germany,Complete,36.86,4
+2026-09-11,11915,84,Apparel,France,Complete,226.8,1
+2026-08-15,11916,176,Apparel,Spain,Complete,252.41,2
+2026-06-07,11917,257,Accessories,United Kingdom,Returned,169.48,3
+2026-11-09,11918,108,Apparel,United Kingdom,Complete,89.69,4
+2026-03-29,11919,437,Apparel,Germany,Complete,307.66,4
+2026-12-01,11920,305,Outerwear,Italy,Complete,300.86,4
+2026-06-05,11921,190,Apparel,Italy,Complete,242.11,3
+2026-08-19,11922,158,Outerwear,Netherlands,Complete,36.62,4
+2026-01-29,11923,210,Accessories,Germany,Complete,253.61,1
+2026-04-14,11924,107,Accessories,Italy,Complete,41.75,4
+2026-07-15,11925,167,Apparel,Spain,Returned,178.34,3
+2026-02-24,11926,39,Apparel,Germany,Complete,241.01,4
+2026-01-24,11927,400,Outerwear,Belgium,Complete,114.84,4
+2026-01-31,11928,52,Footwear,United Kingdom,Complete,188.3,4
+2026-05-26,11929,57,Outerwear,Germany,Cancelled,56.09,4
+2026-03-19,11930,448,Apparel,Italy,Returned,92.0,1
+2026-08-13,11931,126,Accessories,Italy,Returned,186.34,3
+2026-01-12,11932,72,Footwear,United Kingdom,Complete,292.95,4
+2026-04-20,11933,95,Accessories,Belgium,Complete,166.33,3
+2026-04-12,11934,347,Accessories,Italy,Returned,248.08,1
+2026-03-13,11935,62,Outerwear,Netherlands,Complete,264.73,1
+2026-09-28,11936,31,Accessories,Switzerland,Returned,159.6,1
+2026-09-16,11937,448,Accessories,Belgium,Complete,198.82,1
+2026-02-08,11938,290,Footwear,France,Returned,80.09,1
+2026-10-21,11939,240,Apparel,France,Cancelled,157.82,3
+2026-08-27,11940,232,Apparel,United Kingdom,Complete,86.78,3
+2026-08-21,11941,271,Outerwear,Switzerland,Complete,198.8,1
+2026-11-16,11942,425,Outerwear,Switzerland,Complete,99.19,4
+2026-03-19,11943,133,Apparel,United Kingdom,Returned,165.46,2
+2026-10-22,11944,182,Apparel,Spain,Complete,93.75,2
+2026-02-21,11945,14,Footwear,Germany,Returned,134.33,1
+2026-06-17,11946,446,Accessories,Spain,Cancelled,94.51,3
+2026-03-25,11947,218,Accessories,Spain,Complete,255.12,1
+2026-03-12,11948,450,Outerwear,France,Complete,42.25,2
+2026-07-14,11949,26,Outerwear,Belgium,Complete,91.61,4
+2026-10-30,11950,418,Footwear,France,Complete,179.41,1
+2026-03-25,11951,388,Apparel,France,Complete,246.08,3
+2026-06-12,11952,213,Apparel,Spain,Complete,262.94,3
+2026-09-02,11953,131,Footwear,Belgium,Complete,37.07,4
+2026-07-24,11954,440,Footwear,United Kingdom,Complete,304.53,1
+2026-08-11,11955,435,Accessories,Spain,Cancelled,59.07,4
+2026-08-30,11956,9,Accessories,United Kingdom,Complete,75.11,2
+2026-04-01,11957,290,Footwear,Germany,Returned,79.39,4
+2026-01-20,11958,32,Apparel,Italy,Complete,211.0,2
+2026-08-03,11959,89,Apparel,Germany,Cancelled,265.68,2
+2026-07-06,11960,57,Apparel,Switzerland,Complete,93.16,4
+2026-11-17,11961,192,Accessories,United Kingdom,Complete,258.23,3
+2026-01-15,11962,241,Footwear,Germany,Complete,48.25,4
+2026-11-03,11963,370,Apparel,Germany,Complete,39.26,2
+2026-02-17,11964,215,Footwear,France,Complete,167.36,4
+2026-10-02,11965,226,Apparel,Switzerland,Complete,170.73,3
+2026-03-07,11966,166,Accessories,France,Complete,175.45,2
+2026-03-06,11967,113,Apparel,Germany,Complete,222.87,1
+2026-07-26,11968,145,Footwear,Spain,Complete,106.44,3
+2026-06-18,11969,364,Outerwear,Italy,Complete,128.46,3
+2026-12-05,11970,75,Footwear,Netherlands,Cancelled,48.69,2
+2026-04-04,11971,8,Apparel,Switzerland,Complete,81.14,3
+2026-01-06,11972,293,Outerwear,Belgium,Complete,88.51,4
+2026-08-20,11973,110,Outerwear,Italy,Returned,160.36,3
+2026-12-02,11974,394,Accessories,United Kingdom,Complete,107.76,4
+2026-10-09,11975,234,Footwear,United Kingdom,Returned,109.92,3
+2026-08-07,11976,329,Footwear,Germany,Complete,99.73,4
+2026-02-26,11977,62,Accessories,Germany,Complete,122.5,4
+2026-10-11,11978,43,Apparel,Netherlands,Returned,90.54,2
+2026-01-09,11979,102,Accessories,Germany,Returned,280.08,1
+2026-09-30,11980,186,Apparel,Germany,Complete,80.24,2
+2026-11-22,11981,325,Apparel,Germany,Returned,303.52,4
+2026-04-14,11982,143,Footwear,Netherlands,Complete,146.09,4
+2026-09-01,11983,240,Accessories,Germany,Cancelled,302.37,1
+2026-02-08,11984,129,Accessories,Spain,Cancelled,209.74,1
+2026-01-31,11985,387,Outerwear,Germany,Complete,172.07,2
+2026-05-05,11986,201,Apparel,Netherlands,Complete,203.55,2
+2026-06-29,11987,37,Apparel,Italy,Complete,289.4,1
+2026-10-27,11988,345,Apparel,Spain,Complete,75.59,3
+2026-06-17,11989,6,Footwear,Italy,Returned,64.24,4
+2026-04-29,11990,339,Outerwear,Italy,Complete,189.26,4
+2026-03-20,11991,37,Accessories,Italy,Complete,143.73,3
+2026-02-27,11992,321,Outerwear,Netherlands,Returned,83.01,4
+2026-05-30,11993,116,Footwear,France,Cancelled,206.95,3
+2026-05-04,11994,446,Outerwear,Netherlands,Complete,51.15,1
+2026-05-24,11995,432,Accessories,Italy,Cancelled,179.73,4
+2026-12-08,11996,429,Accessories,United Kingdom,Complete,38.68,4
+2026-05-05,11997,300,Outerwear,Spain,Returned,158.62,3
+2026-02-23,11998,400,Outerwear,Netherlands,Returned,182.91,4
+2026-01-22,11999,309,Footwear,France,Returned,62.05,2
+2026-07-04,12000,298,Outerwear,Netherlands,Cancelled,247.13,3
