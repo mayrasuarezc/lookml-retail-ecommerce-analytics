@@ -11,9 +11,11 @@ organised so each technique is easy to find.
 > validated in Looker** (*Validate LookML*, data tests and dashboards have not been run).
 > What has been done: a static consistency check of all 20 LookML files (balanced braces,
 > `;;` terminators, every `${field}` reference resolving to a defined field, every `set`
-> reference defined). Expect a few small fixes on first validation.
-> The dashboard images below are **layout schematics generated from the dashboard files, not
-> screenshots, and contain no data.**
+> reference defined), and the core metric logic was re-implemented in plain SQL and run on
+> BigQuery against the real dataset (section 2). Expect a few small fixes on first validation.
+> Two kinds of images appear below, and neither is a Looker screenshot:
+> **layout schematics** generated from the dashboard files (no data), and **charts of real
+> results** computed with BigQuery SQL (the data the dashboards are built to show).
 
 ## Contents
 
@@ -77,6 +79,54 @@ by value segment, new customers per month, the web funnel and a **cohort retenti
 
 > Both dashboards are LookML dashboard files, so they live in version control with the model
 > instead of being clicked together in the UI.
+
+### Results on the real data
+
+The charts below show what the dashboard tiles compute, using the data from
+`bigquery-public-data.thelook_ecommerce`. They were produced by running the SQL in
+[`docs/sql/dashboard_tile_queries.sql`](docs/sql/dashboard_tile_queries.sql) in BigQuery on
+2026-12-20 (the raw results are in [`docs/data/`](docs/data/)) and charting them. **They are not
+rendered by Looker.** The SQL is a plain-SQL re-implementation of the LookML logic, not the SQL
+Looker generates. The dataset is synthetic and regenerated daily, so figures drift between runs.
+
+![Headline KPIs](docs/images/kpis_real.png)
+
+**Revenue trend and mix**
+
+![Monthly revenue](docs/images/revenue_trend_real.png)
+
+- Full months roughly doubled, from $236K in January to $491K in November. The two light bars are
+  partial months and are not comparable.
+- The monthly figures add up to $4,372,176 against $4,372,202 in the KPI tile. The $26 gap comes
+  from the two queries running a few minutes apart on a sliding 365-day window.
+
+![Top categories](docs/images/top_categories_real.png)
+
+- Outerwear & Coats and Jeans together make up about 24% of revenue ($1.04M of $4.37M).
+
+![Top brands](docs/images/top_brands_real.png)
+
+**Customers**
+
+![RFM segments](docs/images/rfm_segments_real.png)
+
+- Champions are 19.5% of customers and 34.5% of revenue.
+- At Risk (R <= 2, F >= 3) is the second-largest revenue segment, 29.9%, with 21.4% of customers.
+  This is the natural target for a win-back campaign.
+- Promising / New is 13.6% of customers but only 3.8% of revenue, so it is mostly early-life buyers.
+
+![Cohort retention](docs/images/cohort_retention_real.png)
+
+- Month-1 retention is 3.3% to 5.6% for the 2025 cohorts. Across the 2026 cohorts it rises from
+  about 5.4% (March) to 13.7% (November). Because this is synthetic data, that step-up may reflect
+  how the dataset is generated, not a real behavioural change.
+
+![Web funnel](docs/images/web_funnel_real.png)
+
+- 26.7% of sessions end in a purchase. 63.4% of sessions add to cart, and 42.1% of carts convert,
+  so 57.9% of carts are abandoned.
+- Every session contains a product view, so that funnel step is 100%. That is a property of the
+  dataset, not a modelling choice.
 
 ---
 
@@ -190,15 +240,17 @@ order_items explore -> 2 aggregate tables (daily_etl)
 
 [`docs/sql/dashboard_tile_queries.sql`](docs/sql/dashboard_tile_queries.sql) contains plain
 BigQuery SQL for the main tiles (KPIs, trend, mix, top brands, RFM, cohort retention, web funnel).
-They run in the free BigQuery Sandbox against the public dataset and are meant for sanity-checking
-the model logic and for producing real-data charts.
+They run in the free BigQuery Sandbox (no billing account needed) against the public dataset.
+Results for 01, 02 and 04 to 08 are saved in [`docs/data/`](docs/data/) and charted in section 2.
 
-They are an approximation of the LookML logic, **not the SQL Looker would generate**, and the
-dataset is regenerated daily, so figures drift between runs.
+To repeat: open BigQuery Studio, run one block at a time, export the result as CSV, replace the
+matching file in `docs/data/` and re-render the charts.
 
-<!-- When real results exist, add screenshots here, for example:
-![Executive Overview (Looker)](docs/images/executive_overview_screenshot.png)
--->
+Limits of this approach:
+- The SQL approximates the LookML logic. It is **not the SQL Looker would generate**, and it does
+  not exercise Looker-specific behaviour (access grants, Liquid, aggregate awareness, PDT builds).
+- Query 03 (revenue by traffic source) has not been run yet, so that tile has no chart.
+- Figures drift between runs because the dataset is regenerated daily.
 
 ---
 
@@ -206,7 +258,8 @@ dataset is regenerated daily, so figures drift between runs.
 
 **Limitations**
 - Not yet validated in Looker (see the status note at the top).
-- Dashboard images are schematics, not screenshots.
+- Dashboard images are schematics and the data charts come from SQL, so there are no Looker
+  screenshots.
 - Aggregate tables are only used when a query's fields are a subset of the aggregate's and no
   incompatible filters apply.
 - RFM scores use `NTILE` with tie-breakers, so customers with identical values are split by the
@@ -216,6 +269,7 @@ dataset is regenerated daily, so figures drift between runs.
 
 **Next steps**
 - [ ] Validate in a Looker instance and replace the schematics with real screenshots.
+- [ ] Run query 03 (traffic source) and add its chart.
 - [ ] Add a market-basket derived table (items bought together) and an explore.
 - [ ] Add referential-integrity tests (every order item has a product and a user).
 - [ ] Chain PDT rebuilds so `customer_rfm` waits for `user_order_facts`.
