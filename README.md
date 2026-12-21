@@ -66,7 +66,7 @@ source, category and US state; top brands.
 Customer base, repeat rate, lifetime revenue and recency; **RFM segments**, revenue concentration
 by value segment, new customers per month, the web funnel and a **cohort retention** heatmap.
 
-![Customer Insights layout](docs/images/customer_insights_layout.png)
+
 
 | Tile | LookML fields | Technique shown |
 |---|---|---|
