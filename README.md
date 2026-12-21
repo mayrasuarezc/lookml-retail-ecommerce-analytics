@@ -52,7 +52,8 @@ Revenue, orders, AOV and return rate; a trend tile driven by the **Trend Metric*
 **Trend Timeframe** filters (the `dynamic_metric` and `dynamic_created` fields); mix by traffic
 source, category and US state; top brands.
 
-![Uploading image.png…]()
+<img width="1077" height="565" alt="image" src="https://github.com/user-attachments/assets/5b4ce228-5b96-4755-bdee-2b23c7cb2169" />
+
 
 
 | Tile | LookML fields | Technique shown |
